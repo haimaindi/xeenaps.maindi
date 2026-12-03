@@ -20,28 +20,34 @@ interface FaqEntry {
 
 const FAQS: FaqEntry[] = [
   {
-    qId: 'Apa yang saya terima saat membeli Xeenaps?',
-    qEn: 'What do I receive when purchasing Xeenaps?',
-    aId: 'Anda menerima satu aplikasi pribadi yang sudah jadi dan siap langsung digunakan. Semua sudah disiapkan oleh tim kami hingga Anda tinggal login dan langsung bekerja.',
-    aEn: 'You receive a complete, ready-to-use personal application. Everything is prepared by our team so you can simply sign in and start working.',
+    qId: 'Bukankah fitur-fitur ini bisa didapat gratis dengan menggabungkan GDr*ve, Zot*ro/Mend*ley, Notebo*kLM, Cha*GPT, Gem*ni, Cla*de, dan Not*on?',
+    qEn: 'Can I not get similar features for free by combining GDr*ve, Zot*ro/Mend*ley, Notebo*kLM, Cha*GPT, Gem*ni, Cla*de, and Not*on?',
+    aId: 'Masing-masing alat gratis tersebut memang bagus di fungsinya sendiri, tetapi terpisah-pisah. Anda harus download dan upload ulang PDF berkali-kali, menghadapi batas 300 MB di Zot*ro gratis, limit pesan dan upload harian AI saat deadline, serta tidak memiliki fitur akademik terhubung seperti pencarian PICO/PEO/SPIDER, Spaced Repetition, Bank Soal, Manajemen Pengajaran, Rekam Aktivitas, dan Auto-CV yang tersinkronisasi dari database yang sama. Xeenaps menyatukan semuanya dalam satu aplikasi pribadi sekali bayar.',
+    aEn: 'Each free tool works well in isolation, but they do not connect. You end up re-uploading PDFs repeatedly, hitting the 300 MB free Zot*ro limit, running into daily free AI message and upload caps during deadlines, and still lacking connected PICO/PEO/SPIDER search, Spaced Repetition, Question Banks, Teaching Management, Activity Records, and Auto-CV. Xeenaps unites the entire pipeline in one private one-time-payment app.',
   },
   {
-    qId: 'Mengapa saya perlu membuat akun email baru untuk aplikasi ini?',
-    qEn: 'Why do I need a dedicated new email account for this app?',
-    aId: 'Karena Xeenaps menerapkan sistem satu user satu aplikasi dengan database dan penyimpanan pribadi masing-masing. Menggunakan email khusus (dibuat sendiri atau dibuatkan tim kami) memastikan data Anda terpisah total dari data pengguna lain dan memudahkan proses maintenance bila diperlukan.',
-    aEn: 'Because Xeenaps gives every buyer a private app with its own separate database and storage. Using a dedicated email (created by you or our team) keeps your data completely isolated and makes maintenance straightforward.',
+    qId: 'Apa yang saya terima saat membeli Xeenaps dan perangkat apa saja yang didukung?',
+    qEn: 'What do I receive when purchasing Xeenaps and which devices are supported?',
+    aId: 'Anda menerima satu aplikasi pribadi yang sudah jadi dan siap langsung digunakan. Semua disiapkan tim kami hingga Anda tinggal login lewat browser. Xeenaps dapat diakses fleksibel kapan pun dan di mana pun melalui Desktop, Laptop, Tablet, maupun Smartphone dengan data tersinkronisasi otomatis.',
+    aEn: 'You receive a complete, ready-to-use personal application prepared by our team so you can sign in right away. Xeenaps works flexibly anytime and anywhere via browser on Desktop, Laptop, Tablet, and Smartphone with automatic sync.',
   },
   {
-    qId: 'Bagaimana jika kapasitas penyimpanan atau batas pemakaian AI saya habis?',
-    qEn: 'What happens if my storage space or AI usage limit runs out?',
-    aId: 'Anda tidak perlu membayar langganan bulanan. Cukup beli Add-On Extra Storage atau Add-On Extra AI Key seharga Rp 150.000 ($15) sekali bayar per upgrade kapan pun limit Anda penuh—sehingga kapasitas dan pemakaian AI terasa seperti tanpa batas.',
-    aEn: 'You never have to pay a monthly subscription. Simply purchase the one-time Extra Storage or Extra AI Key Add-On at Rp 150,000 ($15) per upgrade whenever needed—giving you virtually unlimited space and extended AI usage.',
+    qId: 'Mengapa disarankan memakai akun email baru khusus untuk aplikasi ini?',
+    qEn: 'Why is a dedicated new email account recommended for this app?',
+    aId: 'Email pribadi sering bercampur dengan foto dan dokumen non-kerja, sedangkan email kampus berisiko dinonaktifkan setelah Anda lulus atau pindah instansi. Dengan email khusus aplikasi (dibuat sendiri atau dibuatkan tim kami), aplikasi pribadi Anda memiliki database dan penyimpanan terisolasi yang steril, aman lintas institusi seumur hidup, serta mudah dirawat bila dibutuhkan.',
+    aEn: 'Personal emails mix academic work with private files, while university emails risk deactivation after graduation or job changes. A dedicated app email (created by you or our team) keeps your isolated database and storage clean, institution-independent for life, and straightforward to maintain.',
   },
   {
-    qId: 'Apa keuntungan Xeenaps Priority dan bagaimana biaya maintenance-nya?',
+    qId: 'Berapa kapasitas penyimpanan awal dan bagaimana jika penyimpanan atau batas AI habis?',
+    qEn: 'How much initial storage is included and what happens if storage or AI limits run out?',
+    aId: 'Setiap paket sudah termasuk ruang simpan awal 2.250 MB (setara 2,25 GB) yang mampu menampung sekitar ±1.100–1.500+ artikel PDF jurnal, lebih dari 7,5x lebih lega dari kuota gratis Zot*ro (300 MB). Data teks catatan, soal, dan CV hampir tidak memakan kuota. Jika suatu saat penuh atau limit AI habis, Anda tetap bebas dari biaya bulanan: cukup beli Add-On Extra Storage atau Extra AI Key Rp 150.000 ($15) sekali bayar per upgrade.',
+    aEn: 'Every plan includes 2,250 MB (2.25 GB) of initial storage, holding roughly 1,100–1,500+ journal PDFs, over 7.5x larger than free 300 MB Zot*ro storage. Text notes, quizzes, and CVs barely consume space. If space fills up or AI limits run low, you never pay monthly rent: simply add a one-time Rp 150,000 ($15) Extra Storage or Extra AI Key upgrade.',
+  },
+  {
+    qId: 'Apa keuntungan Xeenaps Priority dan bagaimana ketentuan maintenance-nya?',
     qEn: 'What are the benefits of Xeenaps Priority and how does maintenance work?',
-    aId: 'Dengan berlangganan opsional Xeenaps Priority Rp 25.000/bulan ($3/bln), Anda mendapat Prioritas Maintenance, Free Konsultasi, dan Diskon 10% untuk semua Add-On. Biaya maintenance di luar itu menyesuaikan tingkat kesulitan—namun jika kendala terjadi karena kesalahan developer, perbaikannya 100% gratis.',
-    aEn: 'With optional Xeenaps Priority at Rp 25,000/mo ($3/mo), you receive Priority Maintenance, Free Consultation, and a 10% discount on all Add-Ons. Standard maintenance fees depend on complexity—however, if an issue is caused by a developer error, it is 100% free.',
+    aId: 'Dengan berlangganan opsional Xeenaps Priority Rp 25.000/bulan ($3/bln), Anda mendapat Prioritas Maintenance, Free Konsultasi, dan Diskon 10% untuk semua Add-On. Tanpa berlangganan pun aplikasi tetap bisa dipakai selamanya. Biaya maintenance di luar Priority hanya berlaku bila Anda meminta penyesuaian khusus; jika terjadi error sistem dari sisi developer, perbaikannya 100% gratis.',
+    aEn: 'With optional Xeenaps Priority at Rp 25,000/mo ($3/mo), you receive Priority Maintenance, Free Consultation, and 10% off all Add-Ons. Even without subscribing, your app keeps working forever. Standard maintenance fees apply only to custom requests or user-side issues; developer-side bugs are fixed 100% free.',
   },
   {
     qId: 'Apakah bisa naik paket dari Basic ke Plus atau Pro di kemudian hari?',
@@ -61,14 +67,14 @@ export function FaqAndFooter({
 
   const footerWaHref = `https://wa.me/6285743147338?text=${encodeURIComponent(
     lang === 'id'
-      ? 'Halo CS Xeenaps by Maindi, saya ingin bertanya tentang aplikasi Xeenaps.'
-      : 'Hello Xeenaps by Maindi CS, I have a question about the Xeenaps app.',
+      ? 'Halo CS Xeenaps by Maindi, saya ingin bertanya tentang aplikasi Xeenaps dan ketersediaan slot harga diskon Batch 1.'
+      : 'Hello Xeenaps by Maindi CS, I have a question about Xeenaps and the remaining Batch 1 discount spots.',
   )}`;
 
   return (
     <>
       {/* FAQ Section */}
-      <section id="faq" className="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <section id="faq" className="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-2 text-center">
             <p className="text-xs font-semibold text-sky-900">
@@ -76,8 +82,8 @@ export function FaqAndFooter({
             </p>
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900">
               {lang === 'id'
-                ? 'Kepemilikan, Add-On & Pemeliharaan'
-                : 'Ownership, Add-Ons & Maintenance'}
+                ? 'Perbandingan Tools Gratis, Kapasitas & Kepemilikan'
+                : 'Free Tools Comparison, Storage & Ownership'}
             </h2>
           </div>
 
@@ -114,7 +120,7 @@ export function FaqAndFooter({
       </section>
 
       {/* Quiet Footer with Dynamic Maindi & Xeenaps Logos */}
-      <footer className="bg-slate-50 py-10 sm:py-12">
+      <footer className="bg-white py-10 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-slate-200">
             <div className="flex flex-wrap items-center gap-4">
@@ -153,7 +159,10 @@ export function FaqAndFooter({
                 {lang === 'id' ? 'Keunggulan' : 'Overview'}
               </a>
               <a href="#modules" className="hover:text-sky-900 transition-colors">
-                {lang === 'id' ? 'Fitur' : 'Features'}
+                {lang === 'id' ? 'Modul' : 'Modules'}
+              </a>
+              <a href="#roi-calculator" className="hover:text-sky-900 transition-colors">
+                {lang === 'id' ? 'ROI' : 'ROI'}
               </a>
               <a href="#pricing" className="hover:text-sky-900 transition-colors">
                 {lang === 'id' ? 'Harga' : 'Pricing'}

@@ -24,10 +24,10 @@ export function AppTourModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="app-tour-modal-title"
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/50 backdrop-blur-xs p-0 sm:p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs px-4 py-6 sm:px-6 sm:py-10"
     >
-      <div className="w-full sm:max-w-lg bg-white rounded-t-2xl sm:rounded-2xl border border-slate-200 shadow-xl p-5 sm:p-6 space-y-5 max-h-dvh overflow-y-auto">
-        <div className="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
+      <div className="w-full sm:max-w-lg max-h-full flex flex-col bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden">
+        <div className="flex items-start justify-between gap-4 px-5 py-4 sm:px-6 border-b border-slate-100 shrink-0">
           <div className="flex items-center gap-3">
             <BrandLogoImage
               src={xeenapsLogoUrl}
@@ -58,20 +58,20 @@ export function AppTourModal({
           </button>
         </div>
 
-        <div className="space-y-4">
+        <div className="flex-1 overflow-y-auto px-5 py-4 sm:px-6 sm:py-5 space-y-4">
           <div className="rounded-xl border border-sky-200 bg-sky-50/50 p-4 space-y-2.5">
             <div className="flex items-center gap-2 text-sm font-bold text-sky-900">
               <Monitor className="w-4 h-4 shrink-0" />
               <span>
                 {lang === 'id'
-                  ? 'Rekomendasi: Pengalaman Terbaik di Desktop'
-                  : 'Recommendation: Best Experience on Desktop'}
+                  ? 'Optimal di Desktop & Laptop untuk Kerja Mendalam'
+                  : 'Optimal on Desktop & Laptop for Deep Work'}
               </span>
             </div>
             <p className="text-sm text-slate-700 leading-relaxed">
               {lang === 'id'
-                ? 'App Tour interaktif dirancang dengan ruang kerja lengkap layar lebar (Smart Library, Literature Review ala Ray**n, hingga Question Bank). Anda akan mendapatkan pengalaman terbaik menggunakan Desktop atau Laptop.'
-                : 'The interactive App Tour is designed for a widescreen workspace (Smart Library, Ray**n-style Literature Review, and Question Bank). You will get the best experience on a Desktop or Laptop.'}
+                ? 'App Tour dan aplikasi Xeenaps dirancang dengan ruang kerja layar lebar yang nyaman untuk Smart Library, Literature Review ala Ray*an, manajemen mengajar, hingga Question Bank.'
+                : 'Both the App Tour and Xeenaps are built with a widescreen workspace ideal for Smart Library, Ray*an-style Literature Review, teaching logs, and Question Banks.'}
             </p>
           </div>
 
@@ -79,8 +79,8 @@ export function AppTourModal({
             <Smartphone className="w-4 h-4 text-slate-600 shrink-0 mt-0.5" />
             <p className="text-sm text-slate-600 leading-relaxed">
               {lang === 'id'
-                ? 'Sedang memakai Mobile atau Tablet? Tidak apa-apa, Anda tetap bisa langsung melanjutkan eksplorasi App Tour sekarang tanpa harus daftar akun.'
-                : 'Currently using Mobile or Tablet? No problem at all—you are completely welcome to continue exploring the App Tour right now with zero sign-up.'}
+                ? 'Fleksibel dibuka kapan pun dan di mana pun lewat Smartphone maupun Tablet, praktis untuk baca cepat, Spaced Repetition, dan eksplorasi App Tour langsung tanpa daftar akun.'
+                : 'Flexibly accessible anytime and anywhere on Smartphone or Tablet, handy for quick reading, Spaced Repetition, and exploring the App Tour right now with zero sign-up.'}
             </p>
           </div>
 
@@ -91,7 +91,7 @@ export function AppTourModal({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 px-5 py-4 sm:px-6 border-t border-slate-100 bg-slate-50/70 shrink-0">
           <button
             type="button"
             onClick={onClose}

@@ -11,8 +11,8 @@ const MODULES: ModuleItem[] = [
   {
     id: 'smart-library',
     tier: 'basic',
-    nameId: 'Smart Library (Lebih Pintar dari Zot**o / Men**ley)',
-    nameEn: 'Smart Library (Smarter than Zot**o / Men**ley)',
+    nameId: 'Smart Library (Lebih Pintar dari Zot*ro / Mend*ley)',
+    nameEn: 'Smart Library (Smarter than Zot*ro / Mend*ley)',
     summaryId:
       'Pengisian metadata otomatis (Autofill), pembelajaran aktif dengan berbagai mode Spaced Repetition, terintegrasi AI untuk membuat Peta Pikiran (MindMap), Visual, Audio & Video belajar, Penampil Dokumen Interaktif, Pembuatan Soal, Presentasi (PPT), Catatan, Konsultasi AI, dan Pencarian Metadata Pintar.',
     summaryEn:
@@ -47,12 +47,12 @@ const MODULES: ModuleItem[] = [
   {
     id: 'literature-review',
     tier: 'plus',
-    nameId: 'Tinjauan Literatur ala Ray**n',
-    nameEn: 'Ray**n-Style Literature Review',
+    nameId: 'Tinjauan Literatur ala Ray*an',
+    nameEn: 'Ray*an-Style Literature Review',
     summaryId:
-      'Proses penyaringan dan tinjauan literatur sistematis ala Ray**n yang cepat dan terstruktur langsung di dalam aplikasi Anda sendiri.',
+      'Proses penyaringan dan tinjauan literatur sistematis ala Ray*an yang cepat dan terstruktur langsung di dalam aplikasi Anda sendiri.',
     summaryEn:
-      'Fast, structured systematic literature screening and review workflow inspired by Ray**n right inside your personal app.',
+      'Fast, structured systematic literature screening and review workflow inspired by Ray*an right inside your personal app.',
     highlightId: 'Tersedia di Plus & Pro',
     highlightEn: 'Included in Plus & Pro',
   },
@@ -155,18 +155,18 @@ export function ModulesSection({ lang, onOpenAppTour }: ModulesSectionProps) {
           <div className="space-y-2 max-w-2xl">
             <p className="text-xs font-semibold text-sky-900">
               {lang === 'id'
-                ? 'Fitur Lengkap Dalam Satu Aplikasi · Mudah Dipakai Sehari-hari'
-                : 'Complete All-in-One Features · Built for Daily Ease'}
+                ? 'Alur Kerja Terhubung · Bukan Sekadar Fitur Terpisah'
+                : 'Connected Academic Pipeline · Far Beyond Isolated Tools'}
             </p>
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900 text-balance">
               {lang === 'id'
-                ? 'Semua yang Anda butuhkan untuk belajar, meneliti, mengajar, dan berkarya.'
-                : 'Everything you need to study, research, teach, and build your academic career.'}
+                ? 'Semua yang Anda butuhkan untuk belajar, meneliti, mengajar, dan berkarya, saling tersambung otomatis.'
+                : 'Everything you need to study, research, teach, and build your academic career, automatically connected.'}
             </h2>
             <p className="text-sm text-slate-600">
               {lang === 'id'
-                ? 'Cocok untuk mahasiswa, dosen, peneliti, dan pembelajar aktif yang ingin cara kerja lebih pintar dan teratur.'
-                : 'Designed for students, lecturers, researchers, and active learners who want a smarter, organized workflow.'}
+                ? 'Cocok untuk mahasiswa, dosen, peneliti, dan pembelajar aktif yang ingin cara kerja lebih pintar tanpa mengulang input data di banyak aplikasi.'
+                : 'Built for students, lecturers, researchers, and active learners who want a smarter workflow without re-entering data across multiple apps.'}
             </p>
           </div>
 
@@ -219,6 +219,53 @@ export function ModulesSection({ lang, onOpenAppTour }: ModulesSectionProps) {
             >
               Pro
             </button>
+          </div>
+        </div>
+
+        {/* 3-Stage Value Pipeline Summary */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1">
+            <p className="text-xs font-mono font-semibold text-sky-900">
+              {lang === 'id' ? 'Tahap 01 · Basic, Plus & Pro' : 'Stage 01 · Basic, Plus & Pro'}
+            </p>
+            <h3 className="text-sm font-bold text-slate-900">
+              {lang === 'id' ? 'Temukan & Kuasai Materi' : 'Discover & Master Material'}
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              {lang === 'id'
+                ? 'Cari jurnal PICO/PEO/SPIDER, simpan di Smart Library, lalu ubah menjadi MindMap, Audio/Video, PPT, Soal, dan Spaced Repetition.'
+                : 'Find papers via PICO/PEO/SPIDER, save to Smart Library, and turn them into MindMaps, Audio/Video, PPTs, Quizzes, and Spaced Repetition.'}
+            </p>
+          </div>
+
+          <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1">
+            <p className="text-xs font-mono font-semibold text-sky-900">
+              {lang === 'id' ? 'Tahap 02 · Plus & Pro' : 'Stage 02 · Plus & Pro'}
+            </p>
+            <h3 className="text-sm font-bold text-slate-900">
+              {lang === 'id' ? 'Riset & Publikasi Sistematis' : 'Systematic Research & Publishing'}
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              {lang === 'id'
+                ? 'Saring literatur ala Ray*an, temukan research gap lewat AI Brainstorming, kelola log riset, hingga arsip publikasi & LoA.'
+                : 'Screen papers Ray*an-style, uncover research gaps with AI Brainstorming, and track research logs alongside publication LoAs.'}
+            </p>
+          </div>
+
+          <div className="rounded-xl border border-sky-200 bg-sky-50/50 p-4 space-y-1">
+            <p className="text-xs font-mono font-semibold text-sky-900">
+              {lang === 'id' ? 'Tahap 03 · Eksklusif Pro' : 'Stage 03 · Pro Exclusive'}
+            </p>
+            <h3 className="text-sm font-bold text-slate-900">
+              {lang === 'id'
+                ? 'Mengajar, Bank Soal & CV Otomatis'
+                : 'Teaching, Exam Bank & Auto-CV'}
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              {lang === 'id'
+                ? 'Fitur karier akademik yang tidak ada di tools gratis: kalender & laporan mengajar, bank soal ujian, rekam aktivitas, dan CV siap cetak.'
+                : 'Career tools unavailable in free stacks: class calendars & workload reports, exam banks, activity records, and instant CVs.'}
+            </p>
           </div>
         </div>
 

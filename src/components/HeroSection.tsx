@@ -47,14 +47,14 @@ export function HeroSection({
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">
               {lang === 'id'
-                ? 'Ubah Cara Belajar & Riset Menjadi Lebih Pintar dan Mudah.'
-                : 'Make Your Learning & Research Workflow Smarter and Effortless.'}
+                ? 'Berhenti Pindah-Pindah 6 Aplikasi. Satu Ruang Kerja Pribadi untuk Belajar, Riset & Mengajar.'
+                : 'Stop Switching Across 6 Apps. One Private Workspace for Learning, Research & Teaching.'}
             </h1>
 
             <p className="text-base text-slate-600 leading-relaxed max-w-2xl">
               {lang === 'id'
-                ? 'Dari Smart Library yang lebih cerdas, pencarian jurnal kredibel, tinjauan literatur ala Ray**n, hingga manajemen mengajar dan pembuat CV otomatis. Satu aplikasi pribadi milik Anda sendiri dengan sistem sekali bayar tanpa langganan bulanan.'
-                : 'From a smarter library and credible literature discovery to Ray**n-style reviews, teaching management, and automated CV creation. Your own personal app with a one-time payment and zero monthly subscriptions.'}
+                ? 'Cari jurnal PICO/PEO/SPIDER, kuasai materi dengan Spaced Repetition & Bank Soal, lakukan tinjauan literatur ala Ray*an, kelola jadwal mengajar, hingga cetak CV akademik otomatis. Satu aplikasi pribadi milik Anda sendiri dengan sistem sekali bayar tanpa langganan bulanan.'
+                : 'Search papers with PICO/PEO/SPIDER, master material with Spaced Repetition & Question Banks, run Ray*an-style reviews, manage classes, and generate academic CVs automatically. Your own private app with a one-time payment and zero monthly fees.'}
             </p>
 
             {/* Primary & Secondary Actions */}
@@ -72,17 +72,17 @@ export function HeroSection({
                 href="#pricing"
                 className="inline-flex items-center justify-center min-h-12 px-6 py-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
               >
-                {lang === 'id' ? 'Lihat Paket Aplikasi' : 'View App Plans'}
+                {lang === 'id' ? 'Lihat Harga Diskon (Sisa 7 Slot)' : 'View Discount Plans (7 Spots Left)'}
               </a>
             </div>
 
-            {/* Quiet App Tour Note */}
+            {/* Flexible Cross-Device & App Tour Note */}
             <div className="pt-2 flex items-start gap-2.5 text-xs text-slate-500 leading-relaxed">
               <Monitor className="w-4 h-4 text-sky-900 shrink-0 mt-0.5" />
               <p>
                 {lang === 'id'
-                  ? 'Coba langsung App Tour tanpa daftar akun. Pengalaman terbaik menggunakan Desktop, namun tetap nyaman dibuka lewat Mobile maupun Tablet.'
-                  : 'Try the App Tour sign-up free. Best experienced on Desktop, while remaining fully accessible on Mobile and Tablet.'}
+                  ? 'Akses fleksibel kapan pun & di mana pun lewat Desktop, Laptop, Tablet, maupun Smartphone dengan data tersinkronisasi otomatis. Coba App Tour langsung tanpa daftar akun (layar Desktop paling optimal untuk kerja mendalam).'
+                  : 'Flexible anytime, anywhere access across Desktop, Laptop, Tablet, and Smartphone with automatic sync. Try the App Tour sign-up free (Desktop offers the best widescreen deep-work experience).'}
               </p>
             </div>
           </div>

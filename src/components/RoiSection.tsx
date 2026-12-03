@@ -1,23 +1,32 @@
 import { useState } from 'react';
 import type { CurrencyMode, LanguageMode } from '../types/landing';
 
-interface WhyAndRoiSectionProps {
+interface RoiSectionProps {
   lang: LanguageMode;
   currency: CurrencyMode;
   onChangeCurrency: (currency: CurrencyMode) => void;
   onSelectPro: () => void;
 }
 
-export function WhyAndRoiSection({
+export function RoiSection({
   lang,
   currency,
   onChangeCurrency,
   onSelectPro,
-}: WhyAndRoiSectionProps) {
+}: RoiSectionProps) {
   const [useAiReader, setUseAiReader] = useState(true);
   const [useCloudStorage, setUseCloudStorage] = useState(true);
   const [useAiWorkspace, setUseAiWorkspace] = useState(true);
   const [years, setYears] = useState<1 | 2 | 3>(1);
+
+  const formattedUpdateDate = new Date().toLocaleDateString(
+    lang === 'id' ? 'id-ID' : 'en-US',
+    {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    },
+  );
 
   const monthlyAiReaderIdr = 320000;
   const monthlyCloudStorageIdr = 95000;
@@ -52,96 +61,36 @@ export function WhyAndRoiSection({
   const breakEvenMonthsUsd =
     monthlySaasUsd > 0 ? Math.ceil((xeenapsProLaunchUsd / monthlySaasUsd) * 10) / 10 : 0;
 
+  const hasPaidSaasSelected = useAiReader || useCloudStorage || useAiWorkspace;
+  const estimatedHoursSaved = years * 180;
+
   const formatIdr = (amount: number) => `Rp ${amount.toLocaleString('id-ID')}`;
   const formatUsd = (amount: number) => `$${amount.toLocaleString('en-US')}`;
 
   return (
-    <section id="why-xeenaps" className="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-        {/* UVP & 4 Core USPs in Plain User Language */}
-        <div className="space-y-8">
-          <div className="max-w-3xl space-y-2">
-            <p className="text-xs font-semibold text-sky-900">
-              {lang === 'id'
-                ? 'Keunggulan Utama · Cara Kerja Lebih Pintar & Mudah'
-                : 'Core Advantages · Smarter & Easier Daily Workflow'}
-            </p>
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900 text-balance">
-              {lang === 'id'
-                ? 'Perubahan kebiasaan dan cara kerja menjadi lebih pintar, rapi, dan tanpa biaya langganan.'
-                : 'Transform how you learn and work into a smarter, organized habit without monthly fees.'}
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-2.5">
-              <p className="text-xs font-mono font-semibold text-sky-900">01.</p>
-              <h3 className="text-base font-bold text-slate-900 leading-snug">
-                {lang === 'id' ? 'Sekali Bayar Seumur Hidup' : 'Pay Once, Use Forever'}
-              </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                {lang === 'id'
-                  ? 'Tidak ada tagihan bulanan wajib untuk memakai aplikasi. Anda beli sekali, aplikasi pribadi siap langsung dipakai seterusnya.'
-                  : 'Zero mandatory monthly billing just to keep using your app. Pay once and keep your personal app running.'}
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-2.5">
-              <p className="text-xs font-mono font-semibold text-sky-900">02.</p>
-              <h3 className="text-base font-bold text-slate-900 leading-snug">
-                {lang === 'id'
-                  ? 'Kapasitas Seperti Tanpa Batas'
-                  : 'Virtually Unlimited Capacity'}
-              </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                {lang === 'id'
-                  ? 'Tanpa biaya langganan penyimpanan bulanan. Jika kapasitas penuh, cukup sekali bayar Add-On Extra Storage untuk memperluas ruang simpan Anda.'
-                  : 'No monthly storage fees. Whenever your storage fills up, simply add Extra Storage once to expand your space.'}
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-2.5">
-              <p className="text-xs font-mono font-semibold text-sky-900">03.</p>
-              <h3 className="text-base font-bold text-slate-900 leading-snug">
-                {lang === 'id' ? 'AI Seperti Tanpa Batas' : 'Virtually Unlimited AI'}
-              </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                {lang === 'id'
-                  ? 'Tanpa biaya langganan AI bulanan. Bila batas pemakaian AI mulai habis, cukup sekali bayar Add-On Extra AI Key untuk limit yang jauh lebih panjang.'
-                  : 'No monthly AI subscription. If your AI usage limit runs low, a single Add-On Extra AI Key purchase extends your capacity.'}
-              </p>
-            </div>
-
-            <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-2.5">
-              <p className="text-xs font-mono font-semibold text-sky-900">04.</p>
-              <h3 className="text-base font-bold text-slate-900 leading-snug">
-                {lang === 'id' ? 'Satu Pengguna, Satu Aplikasi' : 'One User, One Private App'}
-              </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                {lang === 'id'
-                  ? 'Setiap pengguna mendapat aplikasi jadi dengan database dan tempat penyimpanan milik masing-masing, sehingga aman dan terbebas dari risiko tercampur.'
-                  : 'Every user receives a ready-to-use app with their own separate database and file storage, free from co-mingling risks.'}
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Interactive ROI Cost Calculator */}
-        <div
-          id="roi-calculator"
-          className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-6"
-        >
+    <section
+      id="roi-calculator"
+      className="py-14 sm:py-20 bg-slate-50 border-b border-slate-200"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        {/* Time + Money ROI Dual Framing */}
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
-            <div className="space-y-1">
-              <h3 className="text-lg sm:text-xl font-extrabold text-sky-900">
+            <div className="space-y-1 max-w-2xl">
+              <p className="text-xs font-semibold text-sky-900">
                 {lang === 'id'
-                  ? 'Perbandingan Biaya vs Aplikasi Berlangganan'
-                  : 'Cost Comparison vs Monthly Subscription Apps'}
-              </h3>
-              <p className="text-sm text-slate-600">
+                  ? `Nilai Investasi & ROI · Update Harga per ${formattedUpdateDate}`
+                  : `Investment & ROI · Pricing Updated as of ${formattedUpdateDate}`}
+              </p>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 {lang === 'id'
-                  ? 'Hitung berapa banyak biaya yang Anda hemat dengan sistem sekali bayar Xeenaps Pro.'
-                  : 'See how much you save by switching from recurring monthly tools to a one-time Xeenaps Pro purchase.'}
+                  ? 'Hitung Penghematan Waktu Kerja & Biaya Langganan Anda'
+                  : 'Calculate Your Saved Work Hours & Subscription Costs'}
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                {lang === 'id'
+                  ? 'Baik Anda saat ini memakai tools gratis (membayar dengan waktu pindah-pindah tab) maupun membayar langganan bulanan, Xeenaps Pro sekali bayar langsung mengembalikan nilai waktu dan biaya Anda.'
+                  : 'Whether you currently piece together free tools (paying with lost hours) or pay monthly SaaS subscriptions, a single Xeenaps Pro purchase pays back quickly in both time and money.'}
               </p>
             </div>
 
@@ -175,14 +124,40 @@ export function WhyAndRoiSection({
             </div>
           </div>
 
+          {/* Highlight Bar for Free-Stack Users (Time Savings) */}
+          <div className="rounded-xl border border-sky-200 bg-sky-50/60 p-4 sm:p-5 grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+            <div className="md:col-span-2 space-y-1">
+              <p className="text-xs font-bold text-sky-900">
+                {lang === 'id'
+                  ? 'Selama Ini Pakai Kombinasi Tools Gratis (Rp 0/bln)?'
+                  : 'Currently Using Free Tools Only ($0/mo)?'}
+              </p>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                {lang === 'id'
+                  ? 'Berpindah antar 6+ aplikasi, upload ulang PDF, dan rekap CV/laporan manual rata-rata memakan ±3,5 jam/minggu. Dengan 1 ruang kerja Xeenaps Pro, Anda menghemat sekitar 180 jam kerja/tahun, setara kurang dari Rp 2.800/hari di tahun pertama.'
+                  : 'Switching across 6+ free apps, re-uploading PDFs, and manually rebuilding CVs or teaching logs takes ~3.5 hours/week. One unified Xeenaps Pro workspace saves ~180 hours/year, under $0.36/day in year one.'}
+              </p>
+            </div>
+            <div className="md:text-right space-y-0.5">
+              <p className="text-xs text-slate-500">
+                {lang === 'id'
+                  ? `Estimasi Waktu Hemat (${years} Thn)`
+                  : `Est. Time Saved (${years} Yr)`}
+              </p>
+              <p className="text-2xl font-extrabold font-mono tabular-nums text-sky-900">
+                ±{estimatedHoursSaved} {lang === 'id' ? 'Jam' : 'Hours'}
+              </p>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Interactive Controls */}
             <div className="lg:col-span-7 space-y-5">
               <div className="space-y-2.5">
                 <p className="text-sm font-semibold text-slate-800">
                   {lang === 'id'
-                    ? 'Pilih aplikasi berlangganan yang biasa Anda bayar per bulan:'
-                    : 'Select monthly tools you currently pay for:'}
+                    ? 'Centang langganan berbayar yang juga ingin Anda hentikan (opsional):'
+                    : 'Check any paid monthly tools you want to replace (optional):'}
                 </p>
 
                 <label className="flex items-center justify-between gap-4 p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white cursor-pointer min-h-12 transition-colors">
@@ -220,8 +195,8 @@ export function WhyAndRoiSection({
                     />
                     <span>
                       {lang === 'id'
-                        ? 'Tambahan Penyimpanan Referensi (seperti Zot**o / Men**ley)'
-                        : 'Extra Reference Storage (e.g. Zot**o / Men**ley)'}
+                        ? 'Tambahan Penyimpanan Referensi (seperti Zot*ro / Mend*ley)'
+                        : 'Extra Reference Storage (e.g. Zot*ro / Mend*ley)'}
                     </span>
                   </span>
                   <span className="text-sm font-mono font-semibold text-slate-700 tabular-nums shrink-0">
@@ -286,61 +261,114 @@ export function WhyAndRoiSection({
 
             {/* Calculation Summary */}
             <div className="lg:col-span-5 rounded-2xl bg-slate-900 text-white p-6 space-y-5">
-              <div className="space-y-1">
-                <p className="text-xs font-medium text-slate-300">
-                  {lang === 'id'
-                    ? `Total Biaya Langganan (${totalMonths} Bulan)`
-                    : `Total Subscription Cost (${totalMonths} Months)`}
-                </p>
-                <p className="text-2xl font-extrabold font-mono tabular-nums text-slate-200 line-through">
-                  {currency === 'IDR' ? formatIdr(totalSaasIdr) : formatUsd(totalSaasUsd)}
-                </p>
-              </div>
+              {hasPaidSaasSelected ? (
+                <div className="space-y-1">
+                  <p className="text-xs font-medium text-slate-300">
+                    {lang === 'id'
+                      ? `Total Biaya Langganan (${totalMonths} Bulan)`
+                      : `Total Subscription Cost (${totalMonths} Months)`}
+                  </p>
+                  <p className="text-2xl font-extrabold font-mono tabular-nums text-slate-200 line-through">
+                    {currency === 'IDR' ? formatIdr(totalSaasIdr) : formatUsd(totalSaasUsd)}
+                  </p>
+                </div>
+              ) : (
+                <div className="space-y-1">
+                  <p className="text-xs font-medium text-slate-300">
+                    {lang === 'id'
+                      ? `Mode Stack Gratis (${totalMonths} Bulan)`
+                      : `Free-Stack Mode (${totalMonths} Months)`}
+                  </p>
+                  <p className="text-lg font-bold text-slate-100">
+                    {lang === 'id'
+                      ? `±${estimatedHoursSaved} Jam Kerja Terselamatkan + Storage 2.250 MB`
+                      : `~${estimatedHoursSaved} Work Hours Saved + 2,250 MB Storage`}
+                  </p>
+                </div>
+              )}
 
               <div className="border-t border-slate-800 pt-4 space-y-1">
-                <p className="text-xs font-medium text-amber-400">
+                <div className="flex items-center justify-between gap-2 text-xs">
+                  <span className="font-medium text-amber-400">
+                    {lang === 'id'
+                      ? 'Xeenaps PRO (Harga Diskon Saat Ini)'
+                      : 'Xeenaps PRO (Current Discount Price)'}
+                  </span>
+                  <span className="font-mono text-slate-400">
+                    {lang === 'id' ? 'Sisa 7/15 slot' : '7/15 left'}
+                  </span>
+                </div>
+                <div className="flex items-baseline gap-2.5">
+                  <p className="text-3xl font-extrabold font-mono tabular-nums text-white">
+                    {currency === 'IDR'
+                      ? formatIdr(xeenapsProLaunchIdr)
+                      : formatUsd(xeenapsProLaunchUsd)}
+                  </p>
+                  <p className="text-xs font-mono tabular-nums text-slate-400 line-through">
+                    {currency === 'IDR' ? 'Rp 1.490.000' : '$199'}
+                  </p>
+                </div>
+                <p className="text-xs text-slate-400">
                   {lang === 'id'
-                    ? 'Xeenaps PRO (Sekali Bayar)'
-                    : 'Xeenaps PRO (One-Time Payment)'}
-                </p>
-                <p className="text-3xl font-extrabold font-mono tabular-nums text-white">
-                  {currency === 'IDR'
-                    ? formatIdr(xeenapsProLaunchIdr)
-                    : formatUsd(xeenapsProLaunchUsd)}
+                    ? `Update per ${formattedUpdateDate} · Sekali bayar selamanya`
+                    : `Updated ${formattedUpdateDate} · One-time payment forever`}
                 </p>
               </div>
 
-              <div className="border-t border-slate-800 pt-4 grid grid-cols-2 gap-4">
-                <div>
-                  <p className="text-xs text-slate-400">
-                    {lang === 'id' ? 'Estimasi Hemat' : 'Estimated Savings'}
-                  </p>
-                  <p className="text-lg font-bold font-mono tabular-nums text-emerald-400">
-                    {currency === 'IDR' ? formatIdr(savingsIdr) : formatUsd(savingsUsd)}
-                  </p>
+              {hasPaidSaasSelected ? (
+                <div className="border-t border-slate-800 pt-4 grid grid-cols-2 gap-4">
+                  <div>
+                    <p className="text-xs text-slate-400">
+                      {lang === 'id' ? 'Estimasi Hemat' : 'Estimated Savings'}
+                    </p>
+                    <p className="text-lg font-bold font-mono tabular-nums text-emerald-400">
+                      {currency === 'IDR' ? formatIdr(savingsIdr) : formatUsd(savingsUsd)}
+                    </p>
+                  </div>
+                  <div>
+                    <p className="text-xs text-slate-400">
+                      {lang === 'id' ? 'Balik Modal Dalam' : 'Break-Even In'}
+                    </p>
+                    <p className="text-lg font-bold font-mono tabular-nums text-white">
+                      {currency === 'IDR'
+                        ? breakEvenMonthsIdr > 0
+                          ? `< ${Math.ceil(breakEvenMonthsIdr)} ${lang === 'id' ? 'Bulan' : 'Mo'}`
+                          : '-'
+                        : breakEvenMonthsUsd > 0
+                          ? `< ${Math.ceil(breakEvenMonthsUsd)} ${lang === 'id' ? 'Bulan' : 'Mo'}`
+                          : '-'}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <p className="text-xs text-slate-400">
-                    {lang === 'id' ? 'Balik Modal Dalam' : 'Break-Even In'}
-                  </p>
-                  <p className="text-lg font-bold font-mono tabular-nums text-white">
-                    {currency === 'IDR'
-                      ? breakEvenMonthsIdr > 0
-                        ? `< ${Math.ceil(breakEvenMonthsIdr)} ${lang === 'id' ? 'Bulan' : 'Mo'}`
-                        : '-'
-                      : breakEvenMonthsUsd > 0
-                        ? `< ${Math.ceil(breakEvenMonthsUsd)} ${lang === 'id' ? 'Bulan' : 'Mo'}`
-                        : '-'}
-                  </p>
+              ) : (
+                <div className="border-t border-slate-800 pt-4 grid grid-cols-2 gap-4">
+                  <div>
+                    <p className="text-xs text-slate-400">
+                      {lang === 'id' ? 'Kapasitas PDF' : 'PDF Capacity'}
+                    </p>
+                    <p className="text-lg font-bold font-mono tabular-nums text-emerald-400">
+                      2.250 MB
+                    </p>
+                  </div>
+                  <div>
+                    <p className="text-xs text-slate-400">
+                      {lang === 'id' ? 'Slot Diskon' : 'Discount Quota'}
+                    </p>
+                    <p className="text-lg font-bold font-mono tabular-nums text-amber-400">
+                      {lang === 'id' ? 'Sisa 7 Slot' : '7 Spots Left'}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              )}
 
               <button
                 type="button"
                 onClick={onSelectPro}
                 className="w-full min-h-11 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-sm font-bold transition-colors cursor-pointer"
               >
-                {lang === 'id' ? 'Ambil Xeenaps PRO Sekarang' : 'Get Xeenaps PRO Now'}
+                {lang === 'id'
+                  ? 'Ambil Harga Diskon Sekarang (Sisa 7 Slot)'
+                  : 'Claim Discount Price Now (7 Spots Left)'}
               </button>
             </div>
           </div>

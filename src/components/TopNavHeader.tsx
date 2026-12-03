@@ -47,16 +47,16 @@ export function TopNavHeader({
             {lang === 'id' ? 'Keunggulan' : 'Overview'}
           </a>
           <a
-            href="#roi-calculator"
-            className="hover:text-sky-900 transition-colors whitespace-nowrap shrink-0 py-2"
-          >
-            {lang === 'id' ? 'Kalkulator ROI' : 'ROI Calculator'}
-          </a>
-          <a
             href="#modules"
             className="hover:text-sky-900 transition-colors whitespace-nowrap shrink-0 py-2"
           >
             {lang === 'id' ? 'Modul' : 'Modules'}
+          </a>
+          <a
+            href="#roi-calculator"
+            className="hover:text-sky-900 transition-colors whitespace-nowrap shrink-0 py-2"
+          >
+            {lang === 'id' ? 'Kalkulator ROI' : 'ROI Calculator'}
           </a>
           <a
             href="#pricing"
@@ -135,18 +135,18 @@ export function TopNavHeader({
               {lang === 'id' ? 'Keunggulan' : 'Overview'}
             </a>
             <a
-              href="#roi-calculator"
-              onClick={() => setMobileMenuOpen(false)}
-              className="min-h-11 px-3 flex items-center rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-900"
-            >
-              {lang === 'id' ? 'Kalkulator ROI' : 'ROI Calculator'}
-            </a>
-            <a
               href="#modules"
               onClick={() => setMobileMenuOpen(false)}
               className="min-h-11 px-3 flex items-center rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-900"
             >
               {lang === 'id' ? 'Modul' : 'Modules'}
+            </a>
+            <a
+              href="#roi-calculator"
+              onClick={() => setMobileMenuOpen(false)}
+              className="min-h-11 px-3 flex items-center rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-sky-900"
+            >
+              {lang === 'id' ? 'Kalkulator ROI' : 'ROI Calculator'}
             </a>
             <a
               href="#pricing"

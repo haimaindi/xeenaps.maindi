@@ -11,8 +11,9 @@ import {
 } from './services/publicAssetService';
 import { TopNavHeader } from './components/TopNavHeader';
 import { HeroSection } from './components/HeroSection';
-import { WhyAndRoiSection } from './components/WhyAndRoiSection';
+import { WhyXeenapsSection } from './components/WhyXeenapsSection';
 import { ModulesSection } from './components/ModulesSection';
+import { RoiSection } from './components/RoiSection';
 import { PricingSection } from './components/PricingSection';
 import { FaqAndFooter } from './components/FaqAndFooter';
 import { AppTourModal } from './components/AppTourModal';
@@ -86,16 +87,18 @@ export default function App() {
           onOpenAppTour={() => setIsAppTourOpen(true)}
         />
 
-        <WhyAndRoiSection
-          lang={lang}
-          currency={currency}
-          onChangeCurrency={setCurrency}
-          onSelectPro={() => handleSelectTier('pro')}
-        />
+        <WhyXeenapsSection lang={lang} />
 
         <ModulesSection
           lang={lang}
           onOpenAppTour={() => setIsAppTourOpen(true)}
+        />
+
+        <RoiSection
+          lang={lang}
+          currency={currency}
+          onChangeCurrency={setCurrency}
+          onSelectPro={() => handleSelectTier('pro')}
         />
 
         <PricingSection

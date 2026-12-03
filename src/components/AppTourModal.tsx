@@ -43,7 +43,7 @@ export function AppTourModal({
                 {lang === 'id' ? 'Masuk ke Live App Tour' : 'Launch Live App Tour'}
               </h2>
               <p className="text-xs font-mono text-slate-500 truncate max-w-xs">
-                xeenapsapptour.fakhriwildana-work.workers.dev/app-tour
+                demo-xeenaps.maindi.id/app-tour
               </p>
             </div>
           </div>
@@ -101,7 +101,7 @@ export function AppTourModal({
           </button>
 
           <a
-            href="https://xeenapsapptour.fakhriwildana-work.workers.dev/app-tour"
+            href="https://demo-xeenaps.maindi.id/app-tour"
             target="_blank"
             rel="noopener noreferrer"
             onClick={onClose}

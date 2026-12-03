@@ -1,0 +1,6 @@
+{
+  "name": "Xeenaps | Smart Personal Learning Platform",
+  "description": "Smart Personal Learning Platform by Maindi. Satu aplikasi pribadi untuk belajar, riset, mengajar, dan karya ilmiah dengan sistem sekali bayar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

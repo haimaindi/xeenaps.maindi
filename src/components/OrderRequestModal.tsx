@@ -21,7 +21,6 @@ export function OrderRequestModal({
 }: OrderRequestModalProps) {
   const [selectedTier, setSelectedTier] = useState<TierId>(initialTier);
   const [fullName, setFullName] = useState('');
-  const [emailChoice, setEmailChoice] = useState<'self' | 'team'>('team');
   const [role, setRole] = useState<'lecturer' | 'grad' | 'undergrad' | 'independent'>('lecturer');
   const [selectedAddOns, setSelectedAddOns] = useState<string[]>([]);
   const [includePriority, setIncludePriority] = useState(false);
@@ -97,11 +96,7 @@ export function OrderRequestModal({
         `- Paket Dipilih: ${getTierDisplay(selectedTier)}`,
         `- Add-On Tambahan: ${addOnTitles || 'Belum ada'}${includePriority && addOnTitles ? ' (Diskon 10% Member Priority)' : ''}`,
         `- Xeenaps Priority (Rp 25.000/bln): ${includePriority ? 'Ya, ikut daftar Priority' : 'Tidak'}`,
-        `- Akun Email Khusus Aplikasi: ${
-          emailChoice === 'team'
-            ? 'Mohon dibuatkan email baru oleh tim Xeenaps'
-            : 'Saya akan membuat email baru sendiri'
-        }`,
+        `- Setup Akun Email: Akan dibuatkan akun email baru khusus aplikasi oleh tim Xeenaps`,
         `- Catatan: ${notes.trim() || '-'}`,
         ``,
         `Mohon informasi ketersediaan 7 slot tersisa, langkah pembayaran, dan antrean setup aplikasinya. Terima kasih.`,
@@ -115,11 +110,7 @@ export function OrderRequestModal({
       `- Selected Tier: ${getTierDisplay(selectedTier)}`,
       `- Add-Ons: ${addOnTitles || 'None'}${includePriority && addOnTitles ? ' (10% Priority Discount)' : ''}`,
       `- Xeenaps Priority ($3/mo): ${includePriority ? 'Yes, join Priority' : 'No'}`,
-      `- Dedicated App Email: ${
-        emailChoice === 'team'
-          ? 'Please have your team create a new email for me'
-          : 'I will create a new email myself'
-      }`,
+      `- App Email Setup: Please create a dedicated new app email for me`,
       `- Notes: ${notes.trim() || '-'}`,
       ``,
       `Please confirm one of the 7 remaining spots, payment details, and my setup queue position. Thank you.`,
@@ -281,45 +272,17 @@ export function OrderRequestModal({
                 </select>
               </div>
 
-              {/* Dedicated Email Preference */}
-              <div className="space-y-1.5">
+              {/* Dedicated Email Setup Info */}
+              <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 space-y-1">
                 <p className="text-sm font-semibold text-slate-900">
                   {lang === 'id'
-                    ? 'Akun Email Baru Khusus Aplikasi'
-                    : 'Dedicated New Email for This App'}
+                    ? 'Pembuatan Akun Email Baru Khusus Aplikasi'
+                    : 'Dedicated New App Email Included'}
                 </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setEmailChoice('team')}
-                    className={`min-h-11 px-3 py-2 rounded-xl border text-xs font-semibold text-left transition-colors cursor-pointer ${
-                      emailChoice === 'team'
-                        ? 'bg-sky-50 border-sky-900 text-sky-900'
-                        : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
-                    }`}
-                  >
-                    {lang === 'id'
-                      ? 'Buatkan email baru oleh tim kami'
-                      : 'Have our team create a new email'}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setEmailChoice('self')}
-                    className={`min-h-11 px-3 py-2 rounded-xl border text-xs font-semibold text-left transition-colors cursor-pointer ${
-                      emailChoice === 'self'
-                        ? 'bg-sky-50 border-sky-900 text-sky-900'
-                        : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
-                    }`}
-                  >
-                    {lang === 'id'
-                      ? 'Saya akan buat email baru sendiri'
-                      : 'I will create a new email myself'}
-                  </button>
-                </div>
-                <p className="text-xs text-slate-500">
+                <p className="text-xs text-slate-600 leading-relaxed">
                   {lang === 'id'
-                    ? 'Agar data aplikasi terpisah dari data pribadi maupun pengguna lain dan memudahkan maintenance.'
-                    : 'Keeps your app data completely separated from other accounts and simplifies maintenance.'}
+                    ? 'Anda tidak perlu menyiapkan email sendiri. Saat setup, tim kami akan membuatkan akun email baru khusus aplikasi agar data Anda terpisah total dari data pribadi maupun pengguna lain serta memudahkan maintenance.'
+                    : 'No need to set up an email yourself. During setup, our team will create a dedicated new app email so your data stays completely isolated and straightforward to maintain.'}
                 </p>
               </div>
 

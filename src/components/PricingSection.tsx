@@ -675,8 +675,8 @@ export function PricingSection({
               </h4>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Hubungi CS di +62 857-4314-7338 selagi tersisa 7 slot harga diskon Batch 1, lakukan pembayaran, lalu masuk antrean setup dengan akun email khusus aplikasi.'
-                  : 'Contact CS at +62 857-4314-7338 while 7 Batch 1 discount spots remain, complete payment, and join the setup queue with your dedicated app email.'}
+                  ? 'Hubungi CS di +62 857-4314-7338 selagi tersisa 7 slot harga diskon Batch 1, lakukan pembayaran, lalu masuk antrean setup. Tim kami akan membuatkan akun email baru khusus aplikasi untuk Anda.'
+                  : 'Contact CS at +62 857-4314-7338 while 7 Batch 1 discount spots remain, complete payment, and enter the setup queue. Our team will create a dedicated new app email for you.'}
               </p>
             </div>
           </div>

@@ -47,14 +47,14 @@ export function HeroSection({
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">
               {lang === 'id'
-                ? 'Berhenti Pindah-Pindah 6 Aplikasi. Satu Ruang Kerja Pribadi untuk Belajar, Riset & Mengajar.'
-                : 'Stop Switching Across 6 Apps. One Private Workspace for Learning, Research & Teaching.'}
+                ? 'Stop Pindah-Pindah Aplikasi. Satu Ruang Kerja Pribadi untuk Belajar, Riset & Mengajar.'
+                : 'Stop Switching Between Apps. One Private Workspace for Learning, Research & Teaching.'}
             </h1>
 
             <p className="text-base text-slate-600 leading-relaxed max-w-2xl">
               {lang === 'id'
-                ? 'Cari jurnal PICO/PEO/SPIDER, kuasai materi dengan Spaced Repetition & Bank Soal, lakukan tinjauan literatur ala Ray*an, kelola jadwal mengajar, hingga cetak CV akademik otomatis. Satu aplikasi pribadi milik Anda sendiri dengan sistem sekali bayar tanpa langganan bulanan.'
-                : 'Search papers with PICO/PEO/SPIDER, master material with Spaced Repetition & Question Banks, run Ray*an-style reviews, manage classes, and generate academic CVs automatically. Your own private app with a one-time payment and zero monthly fees.'}
+                ? 'Satukan seluruh alur belajar, riset, mengajar, hingga karier akademik dalam satu aplikasi pribadi yang terhubung otomatis. Sekali bayar seumur hidup tanpa langganan bulanan, dilengkapi AI terintegrasi dan ruang simpan awal 2.250 MB milik Anda sendiri.'
+                : 'Unite your learning, research, teaching, and academic career in one automatically connected personal app. Pay once forever with zero monthly fees, built-in AI, and 2,250 MB of isolated private storage.'}
             </p>
 
             {/* Primary & Secondary Actions */}

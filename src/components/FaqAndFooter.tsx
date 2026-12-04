@@ -32,10 +32,10 @@ const FAQS: FaqEntry[] = [
     aEn: 'You receive a complete, ready-to-use personal application prepared by our team so you can sign in right away. Xeenaps works flexibly anytime and anywhere via browser on Desktop, Laptop, Tablet, and Smartphone with automatic sync.',
   },
   {
-    qId: 'Mengapa disarankan memakai akun email baru khusus untuk aplikasi ini?',
-    qEn: 'Why is a dedicated new email account recommended for this app?',
-    aId: 'Email pribadi sering bercampur dengan foto dan dokumen non-kerja, sedangkan email kampus berisiko dinonaktifkan setelah Anda lulus atau pindah instansi. Dengan email khusus aplikasi (dibuat sendiri atau dibuatkan tim kami), aplikasi pribadi Anda memiliki database dan penyimpanan terisolasi yang steril, aman lintas institusi seumur hidup, serta mudah dirawat bila dibutuhkan.',
-    aEn: 'Personal emails mix academic work with private files, while university emails risk deactivation after graduation or job changes. A dedicated app email (created by you or our team) keeps your isolated database and storage clean, institution-independent for life, and straightforward to maintain.',
+    qId: 'Mengapa saya akan dibuatkan akun email baru khusus untuk aplikasi ini?',
+    qEn: 'Why will a dedicated new email account be created for this app?',
+    aId: 'Email pribadi sering bercampur dengan foto dan dokumen non-kerja, sedangkan email kampus berisiko dinonaktifkan setelah Anda lulus atau pindah instansi. Dengan dibuatkan akun email khusus aplikasi oleh tim kami, aplikasi pribadi Anda memiliki database dan penyimpanan terisolasi yang steril, aman lintas institusi seumur hidup, serta mudah dirawat bila dibutuhkan.',
+    aEn: 'Personal emails mix academic work with private files, while university emails risk deactivation after graduation or job changes. By having our team create a dedicated app email for you, your isolated database and storage stay clean, institution-independent for life, and straightforward to maintain.',
   },
   {
     qId: 'Berapa kapasitas penyimpanan awal dan bagaimana jika penyimpanan atau batas AI habis?',
@@ -186,14 +186,11 @@ export function FaqAndFooter({
             </div>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-500">
+          <div className="text-xs text-slate-500">
             <p>
               © {new Date().getFullYear()} Xeenaps by Maindi.{' '}
               {lang === 'id' ? 'Semua hak cipta dilindungi.' : 'All rights reserved.'}
             </p>
-            <div className="flex flex-wrap items-center gap-3 font-mono">
-              <span>xeenaps.maindi.com</span>
-            </div>
           </div>
         </div>
       </footer>

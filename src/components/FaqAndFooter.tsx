@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ArrowLeft, ChevronDown } from 'lucide-react';
 import type { LanguageMode } from '../types/landing';
 import { BrandLogoImage } from './BrandLogoImage';
 import { WhatsAppIcon } from './WhatsAppIcon';
@@ -138,7 +138,10 @@ export function FaqAndFooter({
                 ·
               </span>
 
-              <div className="flex items-center gap-2">
+              <a
+                href="https://maindi.id"
+                className="flex items-center gap-2 group rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-900"
+              >
                 <BrandLogoImage
                   src={maindiLogoUrl}
                   alt="Maindi Logo"
@@ -146,12 +149,14 @@ export function FaqAndFooter({
                   sizeClassName="w-7 h-7"
                 />
                 <div>
-                  <p className="text-sm font-bold text-slate-800">Maindi</p>
+                  <p className="text-sm font-bold text-slate-800 group-hover:text-sky-900 transition-colors">
+                    Maindi
+                  </p>
                   <p className="text-xs text-slate-500">
                     {lang === 'id' ? 'Produk Resmi dari Maindi' : 'A Product by Maindi'}
                   </p>
                 </div>
-              </div>
+              </a>
             </div>
 
             <div className="flex flex-wrap items-center gap-5 text-sm font-medium text-slate-600">
@@ -186,11 +191,21 @@ export function FaqAndFooter({
             </div>
           </div>
 
-          <div className="text-xs text-slate-500">
-            <p>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-500">
+            <p suppressHydrationWarning>
               © {new Date().getFullYear()} Xeenaps by Maindi.{' '}
               {lang === 'id' ? 'Semua hak cipta dilindungi.' : 'All rights reserved.'}
             </p>
+
+            <a
+              href="https://maindi.id"
+              className="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 hover:text-sky-900 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto"
+            >
+              <ArrowLeft className="w-4 h-4 shrink-0" />
+              <span>
+                {lang === 'id' ? 'Kembali ke maindi.id' : 'Back to maindi.id'}
+              </span>
+            </a>
           </div>
         </div>
       </footer>

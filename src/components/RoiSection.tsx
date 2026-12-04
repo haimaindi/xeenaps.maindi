@@ -77,7 +77,7 @@ export function RoiSection({
         <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
             <div className="space-y-1 max-w-2xl">
-              <p className="text-xs font-semibold text-sky-900">
+              <p suppressHydrationWarning className="text-xs font-semibold text-sky-900">
                 {lang === 'id'
                   ? `Nilai Investasi & ROI · Update Harga per ${formattedUpdateDate}`
                   : `Investment & ROI · Pricing Updated as of ${formattedUpdateDate}`}
@@ -308,7 +308,7 @@ export function RoiSection({
                     {currency === 'IDR' ? 'Rp 1.490.000' : '$199'}
                   </p>
                 </div>
-                <p className="text-xs text-slate-400">
+                <p suppressHydrationWarning className="text-xs text-slate-400">
                   {lang === 'id'
                     ? `Update per ${formattedUpdateDate} · Sekali bayar selamanya`
                     : `Updated ${formattedUpdateDate} · One-time payment forever`}

@@ -34,7 +34,12 @@ export function HeroSection({
               <span aria-hidden="true">·</span>
               <span>Smart Personal Learning Platform</span>
               <span aria-hidden="true">·</span>
-              <span className="inline-flex items-center gap-1.5 text-sky-900">
+              <a
+                href="https://maindi.id"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sky-900 hover:underline rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-900"
+              >
                 <BrandLogoImage
                   src={maindiLogoUrl}
                   alt="Maindi"
@@ -42,7 +47,7 @@ export function HeroSection({
                   sizeClassName="w-4 h-4"
                 />
                 <span>{lang === 'id' ? 'oleh Maindi' : 'by Maindi'}</span>
-              </span>
+              </a>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">

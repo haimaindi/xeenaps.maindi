@@ -70,7 +70,7 @@ export function PricingSection({
         {/* Header & Currency Switch */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold text-sky-900">
+            <p suppressHydrationWarning className="text-xs font-semibold text-sky-900">
               {lang === 'id'
                 ? `Harga Update per ${formattedUpdateDate} · Sekali Bayar Tanpa Langganan Aplikasi`
                 : `Pricing Updated as of ${formattedUpdateDate} · One-Time Payment, No App Subscription`}
@@ -120,7 +120,7 @@ export function PricingSection({
                 {lang === 'id' ? 'Kuota Harga Diskon Batch 1' : 'Batch 1 Discount Quota'}
               </span>
               <span aria-hidden="true">·</span>
-              <span>
+              <span suppressHydrationWarning>
                 {lang === 'id'
                   ? `Update per ${formattedUpdateDate}`
                   : `As of ${formattedUpdateDate}`}
@@ -190,7 +190,7 @@ export function PricingSection({
                   <span className="text-3xl font-extrabold text-slate-900 font-mono tabular-nums">
                     {currency === 'IDR' ? 'Rp 399.000' : '$49'}
                   </span>
-                  <span className="text-xs text-slate-500">
+                  <span suppressHydrationWarning className="text-xs text-slate-500">
                     {lang === 'id'
                       ? `sekali bayar · per ${formattedUpdateDate}`
                       : `one-time · as of ${formattedUpdateDate}`}
@@ -275,7 +275,7 @@ export function PricingSection({
                   <span className="text-3xl font-extrabold text-slate-900 font-mono tabular-nums">
                     {currency === 'IDR' ? 'Rp 849.000' : '$109'}
                   </span>
-                  <span className="text-xs text-slate-500">
+                  <span suppressHydrationWarning className="text-xs text-slate-500">
                     {lang === 'id'
                       ? `sekali bayar · per ${formattedUpdateDate}`
                       : `one-time · as of ${formattedUpdateDate}`}
@@ -363,7 +363,7 @@ export function PricingSection({
                   <span className="text-3xl font-extrabold text-sky-900 font-mono tabular-nums">
                     {currency === 'IDR' ? 'Rp 999.000' : '$129'}
                   </span>
-                  <span className="text-xs text-slate-500">
+                  <span suppressHydrationWarning className="text-xs text-slate-500">
                     {lang === 'id'
                       ? `sekali bayar · per ${formattedUpdateDate}`
                       : `one-time · as of ${formattedUpdateDate}`}
@@ -457,7 +457,7 @@ export function PricingSection({
                     ? 'Add-On Sekali Bayar (Ekspansi & Upgrade Paket)'
                     : 'One-Time Add-Ons (Expansion & Tier Upgrades)'}
                 </h3>
-                <span className="text-xs font-mono text-slate-500">
+                <span suppressHydrationWarning className="text-xs font-mono text-slate-500">
                   {lang === 'id'
                     ? `Update per ${formattedUpdateDate}`
                     : `As of ${formattedUpdateDate}`}

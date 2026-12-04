@@ -4,8 +4,8 @@ const SPREADSHEET_ID = '1bIpHPS7WxBDTmW1ZWhPNNrz5NJwoxHi1kRDdmQDcVvA';
 const PUBLIC_ASSET_GID = '1405207824';
 
 export const DEFAULT_PUBLIC_BRAND_ASSETS: PublicBrandAssets = {
-  maindiLogoUrl: 'https://lh3.googleusercontent.com/d/1Wv_tgmkLo1WZpBHzASJnZpoAWlDot5Hk',
-  xeenapsLogoUrl: 'https://lh3.googleusercontent.com/d/12GEdWXmFZ8iZb3a0SSWrZ-SPYc-0v87d',
+  maindiLogoUrl: '',
+  xeenapsLogoUrl: '/assets/xeenaps-logo.png',
 };
 
 interface GvizCell {

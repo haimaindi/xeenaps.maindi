@@ -29,6 +29,8 @@ export default function App() {
   const [isOrderModalOpen, setIsOrderModalOpen] = useState(false);
   const [selectedTier, setSelectedTier] = useState<TierId>('pro');
 
+  const [isNotFoundRoute, setIsNotFoundRoute] = useState(false);
+
   useEffect(() => {
     let active = true;
     fetchPublicBrandAssets().then((assets) => {
@@ -51,24 +53,55 @@ export default function App() {
   }, [lang]);
 
   useEffect(() => {
-    if (!brandAssets.maindiLogoUrl) return;
-
-    const iconRels = ['icon', 'apple-touch-icon'];
-    iconRels.forEach((rel) => {
-      let link = document.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
-      if (!link) {
-        link = document.createElement('link');
-        link.rel = rel;
-        document.head.appendChild(link);
+    const normalizedPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    if (normalizedPath !== '/' && normalizedPath !== '/index.html') {
+      setIsNotFoundRoute(true);
+      let robotsMeta = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
+      if (!robotsMeta) {
+        robotsMeta = document.createElement('meta');
+        robotsMeta.name = 'robots';
+        document.head.appendChild(robotsMeta);
       }
-      link.href = brandAssets.maindiLogoUrl;
-    });
-  }, [brandAssets.maindiLogoUrl]);
+      robotsMeta.content = 'noindex, nofollow';
+    }
+  }, []);
 
   const handleSelectTier = (tier: TierId) => {
     setSelectedTier(tier);
     setIsOrderModalOpen(true);
   };
+
+  if (isNotFoundRoute) {
+    return (
+      <div className="min-h-dvh flex flex-col items-center justify-center bg-slate-50 text-slate-900 px-4 text-center">
+        <div className="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-8 shadow-sm space-y-5">
+          <p className="text-xs font-mono font-bold text-sky-900">ERROR 404</p>
+          <h1 className="text-2xl font-extrabold text-slate-900">
+            {lang === 'id' ? 'Halaman Tidak Ditemukan' : 'Page Not Found'}
+          </h1>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            {lang === 'id'
+              ? 'Alamat yang Anda tuju tidak tersedia di Xeenaps. Silakan kembali ke halaman utama Xeenaps atau jelajahi ekosistem Maindi.'
+              : 'The page you requested is not available on Xeenaps. Please return to the Xeenaps homepage or visit Maindi.'}
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 pt-2">
+            <a
+              href="/"
+              className="flex-1 inline-flex items-center justify-center min-h-11 px-4 py-2.5 rounded-xl bg-sky-900 hover:bg-sky-950 text-white text-sm font-bold transition-colors"
+            >
+              {lang === 'id' ? 'Ke Beranda Xeenaps' : 'Back to Xeenaps'}
+            </a>
+            <a
+              href="https://maindi.id"
+              className="flex-1 inline-flex items-center justify-center min-h-11 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-semibold transition-colors"
+            >
+              maindi.id
+            </a>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-dvh flex flex-col bg-slate-50 text-slate-900">

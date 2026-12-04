@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { ArrowLeft, Menu, X } from 'lucide-react';
 import type { LanguageMode } from '../types/landing';
 import { BrandLogoImage } from './BrandLogoImage';
 
@@ -163,7 +163,7 @@ export function TopNavHeader({
               FAQ
             </a>
           </div>
-          <div className="pt-2 border-t border-slate-100">
+          <div className="pt-2 border-t border-slate-100 space-y-2">
             <button
               type="button"
               onClick={() => {
@@ -174,6 +174,13 @@ export function TopNavHeader({
             >
               {lang === 'id' ? 'Coba Live App Tour' : 'Try Live App Tour'}
             </button>
+            <a
+              href="https://maindi.id"
+              className="w-full min-h-11 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold inline-flex items-center justify-center gap-2"
+            >
+              <ArrowLeft className="w-4 h-4 shrink-0" />
+              <span>{lang === 'id' ? 'Kembali ke maindi.id' : 'Back to maindi.id'}</span>
+            </a>
           </div>
         </div>
       )}

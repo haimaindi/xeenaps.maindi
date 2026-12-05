@@ -21,20 +21,20 @@ export const ADDON_OPTIONS: AddOnOption[] = [
     priceIdr: 'Rp 150.000',
     priceUsd: '$15',
     descId:
-      'Sekali bayar per upgrade saat ruang simpan 2.250 MB Anda penuh. Tanpa sewa storage bulanan.',
+      'Biaya konfigurasi sekali bayar untuk menambah kapasitas penyimpanan baru saat ruang simpan 2.250 MB Anda penuh. Tanpa sewa bulanan.',
     descEn:
-      'One-time payment per upgrade whenever your 2,250 MB storage fills up. Zero monthly storage rent.',
+      'One-time configuration fee to add new storage capacity whenever your 2,250 MB space fills up. Zero monthly rent.',
   },
   {
-    id: 'extra-ai-key',
-    titleId: 'Add-On Extra AI Key for Longer Limit',
-    titleEn: 'Add-On Extra AI Key for Longer Limit',
+    id: 'extra-ai-usage',
+    titleId: 'Add-On Extra AI Usage',
+    titleEn: 'Add-On Extra AI Usage',
     priceIdr: 'Rp 150.000',
     priceUsd: '$15',
     descId:
-      'Sekali bayar per upgrade saat batas pemakaian AI habis. Tanpa biaya langganan AI bulanan.',
+      'Biaya konfigurasi sekali bayar untuk menaikkan batas penggunaan AI saat kuota harian/bulanan terasa tidak cukup memenuhi kebutuhan Anda. Tanpa langganan bulanan.',
     descEn:
-      'One-time payment per upgrade when your AI usage limit runs low. Zero monthly AI subscription.',
+      'One-time configuration fee to raise your AI usage ceiling when daily or monthly AI limits feel insufficient for your needs. Zero monthly subscription.',
   },
 ];
 
@@ -72,13 +72,13 @@ export function PricingSection({
           <div className="space-y-2 max-w-2xl">
             <p suppressHydrationWarning className="text-xs font-semibold text-sky-900">
               {lang === 'id'
-                ? `Harga Update per ${formattedUpdateDate} · Sekali Bayar Tanpa Langganan Aplikasi`
-                : `Pricing Updated as of ${formattedUpdateDate} · One-Time Payment, No App Subscription`}
+                ? `Xeenaps Versi 2.0 · Harga Update per ${formattedUpdateDate} · Sekali Bayar Tanpa Langganan Aplikasi`
+                : `Xeenaps Version 2.0 · Pricing Updated as of ${formattedUpdateDate} · One-Time Payment, No App Subscription`}
             </p>
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900 text-balance">
               {lang === 'id'
-                ? 'Pilih paket aplikasi pribadi Anda sekarang sebelum harga diskon Batch 1 berakhir.'
-                : 'Choose your personal app plan now before Batch 1 discount pricing ends.'}
+                ? 'Daripada habis jutaan per tahun untuk langganan banyak aplikasi terpisah, amankan aplikasi pribadi Anda sebelum slot diskon Batch 1 habis.'
+                : 'Instead of spending hundreds every year across separate subscriptions, secure your private app before Batch 1 discount pricing ends.'}
             </h2>
           </div>
 
@@ -446,6 +446,20 @@ export function PricingSection({
           </div>
         </div>
 
+        {/* Supported Payment Methods Micro-Strip */}
+        <div className="rounded-xl border border-slate-200 bg-slate-50/70 px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-600">
+          <p className="font-semibold text-slate-800">
+            {lang === 'id'
+              ? 'Metode Pembayaran yang Didukung (via Konfirmasi CS WhatsApp):'
+              : 'Supported Payment Methods (Confirmed via WhatsApp CS):'}
+          </p>
+          <p className="font-mono text-slate-700">
+            {lang === 'id'
+              ? 'QRIS · Transfer Bank / Virtual Account · E-Wallet · Global Payment'
+              : 'QRIS · Bank Transfer / Virtual Account · E-Wallet · Global Payment'}
+          </p>
+        </div>
+
         {/* Add-Ons & Xeenaps Priority */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
           {/* Add-On Ekspansi & Upgrade Tier */}
@@ -560,8 +574,8 @@ export function PricingSection({
                 </div>
                 <p className="text-sm text-slate-600">
                   {lang === 'id'
-                    ? 'Keanggotaan prioritas opsional. Tanpa berlangganan pun, aplikasi Anda tetap bisa digunakan selamanya.'
-                    : 'Optional priority membership. Even without subscribing, your app continues working forever.'}
+                    ? 'Keanggotaan prioritas opsional. Tanpa berlangganan pun, aplikasi versi Anda tetap bisa digunakan untuk jangka panjang.'
+                    : 'Optional priority membership. Even without subscribing, your purchased app version continues working long-term.'}
                 </p>
               </div>
 
@@ -586,8 +600,8 @@ export function PricingSection({
                   <Check className="w-4 h-4 text-sky-900 shrink-0 mt-0.5" />
                   <span>
                     {lang === 'id'
-                      ? 'Diskon 10% untuk semua Add-On (Upgrade Tier, Extra Storage, & Extra AI Key)'
-                      : '10% Discount on all Add-Ons (Tier Upgrades, Extra Storage, & Extra AI Key)'}
+                      ? 'Diskon 10% untuk semua Add-On (Upgrade Tier, Extra Storage, & Extra AI Usage)'
+                      : '10% Discount on all Add-Ons (Tier Upgrades, Extra Storage, & Extra AI Usage)'}
                   </span>
                 </li>
               </ul>
@@ -599,8 +613,8 @@ export function PricingSection({
               </p>
               <p className="text-xs text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Biaya maintenance hanya berlaku jika Anda meminta penyesuaian khusus atau penanganan kendala di luar cakupan aplikasi. Jika terjadi error sistem dari sisi developer, perbaikan 100% GRATIS.'
-                  : 'Maintenance fees apply only for custom requests or user-side issues outside standard app scope. Any developer-side bug or system issue is fixed 100% FREE.'}
+                  ? 'Perbaikan gratis 100% berlaku khusus apabila murni terjadi bug atau kesalahan sistem dari sisi developer. Apabila kendala disebabkan oleh kesalahan penggunaan atau perubahan dari sisi pengguna, serta permintaan penyesuaian khusus di luar cakupan aplikasi, maka penanganannya dikenakan biaya layanan.'
+                  : '100% free fixes apply strictly when a bug or system error originates purely from the developer side. Issues caused by user-side mistakes, user modifications, or custom requests outside standard app scope carry a service fee.'}
               </p>
             </div>
           </div>
@@ -612,13 +626,13 @@ export function PricingSection({
             <div className="space-y-1.5 max-w-2xl">
               <p className="text-xs font-semibold text-sky-900">
                 {lang === 'id'
-                  ? `Informasi Penting & Alur Pemesanan · Sisa ${REMAINING_DISCOUNT_SLOTS} dari ${TOTAL_DISCOUNT_SLOTS} Slot Diskon`
-                  : `Important Disclaimers & Order Flow · ${REMAINING_DISCOUNT_SLOTS} of ${TOTAL_DISCOUNT_SLOTS} Discount Spots Left`}
+                  ? `Xeenaps Versi 2.0 · Sisa ${REMAINING_DISCOUNT_SLOTS} dari ${TOTAL_DISCOUNT_SLOTS} Slot Diskon`
+                  : `Xeenaps Version 2.0 · ${REMAINING_DISCOUNT_SLOTS} of ${TOTAL_DISCOUNT_SLOTS} Discount Spots Left`}
               </p>
               <h3 className="text-lg sm:text-xl font-extrabold text-slate-900">
                 {lang === 'id'
-                  ? 'Transparansi Kepemilikan Aplikasi & Proses Setup'
-                  : 'App Ownership Transparency & Setup Process'}
+                  ? 'Transparansi Aplikasi & Ketentuan Penting'
+                  : 'App Transparency & Important Disclaimers'}
               </h3>
             </div>
 
@@ -642,13 +656,13 @@ export function PricingSection({
               <p className="text-xs font-mono font-semibold text-sky-900">01.</p>
               <h4 className="text-sm font-bold text-slate-900">
                 {lang === 'id'
-                  ? 'Aplikasi Jadi Siap Pakai'
-                  : 'Ready-to-Use Application'}
+                  ? 'Aplikasi Siap Pakai Versi Terkini (Versi 2.0)'
+                  : 'Ready-to-Use Latest Release (Version 2.0)'}
               </h4>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Anda akan menerima satu aplikasi jadi yang siap langsung digunakan dari Desktop, Laptop, Tablet, maupun Smartphone tanpa repot mengurus pengaturan teknis.'
-                  : 'You receive a complete, ready-to-use application accessible from Desktop, Laptop, Tablet, or Smartphone with zero technical setup required.'}
+                  ? 'Anda langsung menerima aplikasi siap pakai versi rilis terkini yang tercantum di web ini saat pembelian (saat ini Versi 2.0). Aplikasi bisa diakses dan di-install di Desktop, Laptop, Tablet, dan Smartphone layaknya aplikasi ringan.'
+                  : 'You receive a ready-to-use app at the latest release version displayed on this site at purchase (currently Version 2.0). Access and install it directly on Desktop, Laptop, Tablet, and Smartphone like a lightweight app.'}
               </p>
             </div>
 
@@ -656,13 +670,13 @@ export function PricingSection({
               <p className="text-xs font-mono font-semibold text-sky-900">02.</p>
               <h4 className="text-sm font-bold text-slate-900">
                 {lang === 'id'
-                  ? 'Satu Pengguna, Satu Aplikasi & Data Terpisah'
-                  : 'One User, One Private Database & Storage'}
+                  ? 'Tanpa Update Otomatis, Bisa Order Upgrade Request'
+                  : 'No Automatic Updates, Upgrade Requests Available'}
               </h4>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Satu pengguna mendapatkan satu aplikasi pribadi lengkap dengan database dan penyimpanan 2.250 MB milik masing-masing, terbebas dari risiko tercampur.'
-                  : 'Each buyer receives a dedicated app instance with their own isolated database and 2,250 MB initial storage, free from co-mingling risks.'}
+                  ? 'Karena sistemnya sekali bayar dan tiap pengguna memiliki infrastruktur aplikasi masing-masing, fitur baru di versi berikutnya tidak tersedia secara otomatis. Jika suatu saat tertarik dengan versi lebih baru, Anda bisa order upgrade request kapan saja.'
+                  : 'Because this is a one-time purchase and every user owns separate app infrastructure, future feature updates are not pushed automatically. Whenever you want a newer release, you can order an upgrade request anytime.'}
               </p>
             </div>
 
@@ -670,13 +684,13 @@ export function PricingSection({
               <p className="text-xs font-mono font-semibold text-sky-900">03.</p>
               <h4 className="text-sm font-bold text-slate-900">
                 {lang === 'id'
-                  ? 'Order Sebelum Harga Berubah'
-                  : 'Order Before Prices Change'}
+                  ? 'Infrastruktur Mapan & Risiko Pihak Ketiga'
+                  : 'Established Providers & Third-Party Risk'}
               </h4>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Hubungi CS di +62 857-4314-7338 selagi tersisa 7 slot harga diskon Batch 1, lakukan pembayaran, lalu masuk antrean setup. Tim kami akan membuatkan akun email baru khusus aplikasi untuk Anda.'
-                  : 'Contact CS at +62 857-4314-7338 while 7 Batch 1 discount spots remain, complete payment, and enter the setup queue. Our team will create a dedicated new app email for you.'}
+                  ? 'Komponen infrastruktur aplikasi menggunakan service provider besar yang sudah mapan, serta telah dioptimasi agar awet untuk jangka panjang dan mampu menampung kebutuhan data besar. Meski memakai provider besar cenderung lebih aman dan stabil, risiko perubahan kebijakan dari penyedia pihak ketiga tetap berada di luar kendali dan tanggung jawab kami. Apabila suatu saat diperlukan penyesuaian teknis, tim kami tetap siap membantu melalui layanan maintenance.'
+                  : 'The app infrastructure runs on major, well-established service providers and is optimized for long-term durability and large data needs. While major providers offer stronger stability and security, any changes to third-party provider policies remain outside our control and liability. Whenever technical adjustments are needed, our team remains ready to assist via maintenance service.'}
               </p>
             </div>
           </div>

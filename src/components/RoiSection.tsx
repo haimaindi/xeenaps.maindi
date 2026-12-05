@@ -84,13 +84,13 @@ export function RoiSection({
               </p>
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 {lang === 'id'
-                  ? 'Hitung Penghematan Waktu Kerja & Biaya Langganan Anda'
+                  ? 'Hitung Sendiri: Berapa Jam Kerja dan Biaya Langganan yang Bisa Anda Hemat'
                   : 'Calculate Your Saved Work Hours & Subscription Costs'}
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {lang === 'id'
-                  ? 'Baik Anda saat ini memakai tools gratis (membayar dengan waktu pindah-pindah tab) maupun membayar langganan bulanan, Xeenaps Pro sekali bayar langsung mengembalikan nilai waktu dan biaya Anda.'
-                  : 'Whether you currently piece together free tools (paying with lost hours) or pay monthly SaaS subscriptions, a single Xeenaps Pro purchase pays back quickly in both time and money.'}
+                  ? 'Selama ini pakai tools gratisan (habis waktu pindah-pindah tab) atau sudah langganan aplikasi bulanan? Bandingkan langsung berapa banyak waktu dan biaya yang kembali ke Anda setelah beralih ke Xeenaps Pro sekali bayar.'
+                  : 'Whether you currently piece together free tools (losing hours switching tabs) or pay monthly subscriptions, see how quickly a single Xeenaps Pro purchase pays back in both time and money.'}
               </p>
             </div>
 
@@ -134,7 +134,7 @@ export function RoiSection({
               </p>
               <p className="text-sm text-slate-700 leading-relaxed">
                 {lang === 'id'
-                  ? 'Berpindah antar 6+ aplikasi, upload ulang PDF, dan rekap CV/laporan manual rata-rata memakan ±3,5 jam/minggu. Dengan 1 ruang kerja Xeenaps Pro, Anda menghemat sekitar 180 jam kerja/tahun, setara kurang dari Rp 2.800/hari di tahun pertama.'
+                  ? 'Pindah-pindah antar 6+ aplikasi, upload ulang PDF, dan rekap laporan mengajar atau CV secara manual rata-rata memakan ±3,5 jam per minggu. Dengan satu ruang kerja Xeenaps Pro, Anda menghemat sekitar 180 jam kerja setahun, setara kurang dari Rp 2.800 per hari di tahun pertama.'
                   : 'Switching across 6+ free apps, re-uploading PDFs, and manually rebuilding CVs or teaching logs takes ~3.5 hours/week. One unified Xeenaps Pro workspace saves ~180 hours/year, under $0.36/day in year one.'}
               </p>
             </div>

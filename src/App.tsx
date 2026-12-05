@@ -30,6 +30,7 @@ export default function App() {
   const [selectedTier, setSelectedTier] = useState<TierId>('pro');
 
   const [isNotFoundRoute, setIsNotFoundRoute] = useState(false);
+  const [showMobileSticky, setShowMobileSticky] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -64,6 +65,15 @@ export default function App() {
       }
       robotsMeta.content = 'noindex, nofollow';
     }
+  }, []);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowMobileSticky(window.scrollY > 420);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const handleSelectTier = (tier: TierId) => {
@@ -163,6 +173,28 @@ export default function App() {
         lang={lang}
         onClose={() => setIsOrderModalOpen(false)}
       />
+
+      {/* Mobile Sticky CTA Bar (Appears only after Hero, hidden while modals are open) */}
+      {showMobileSticky && !isAppTourOpen && !isOrderModalOpen && (
+        <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-sm border-t border-slate-200 px-4 py-2.5 shadow-lg">
+          <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setIsAppTourOpen(true)}
+              className="flex-1 min-h-12 px-3 py-2 rounded-xl border border-slate-300 bg-white text-slate-800 text-xs font-semibold whitespace-nowrap cursor-pointer"
+            >
+              {lang === 'id' ? 'App Tour' : 'App Tour'}
+            </button>
+            <button
+              type="button"
+              onClick={() => handleSelectTier('pro')}
+              className="flex-2 min-h-12 px-4 py-2 rounded-xl bg-sky-900 hover:bg-sky-950 text-white text-xs font-bold whitespace-nowrap cursor-pointer"
+            >
+              {lang === 'id' ? 'Amankan Slot (Sisa 7)' : 'Claim Spot (7 Left)'}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

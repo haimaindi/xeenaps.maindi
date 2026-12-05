@@ -79,8 +79,8 @@ export function AppTourModal({
             <Smartphone className="w-4 h-4 text-slate-600 shrink-0 mt-0.5" />
             <p className="text-sm text-slate-600 leading-relaxed">
               {lang === 'id'
-                ? 'Fleksibel dibuka kapan pun dan di mana pun lewat Smartphone maupun Tablet, praktis untuk baca cepat, Spaced Repetition, dan eksplorasi App Tour langsung tanpa daftar akun.'
-                : 'Flexibly accessible anytime and anywhere on Smartphone or Tablet, handy for quick reading, Spaced Repetition, and exploring the App Tour right now with zero sign-up.'}
+                ? 'Bisa diakses lewat browser maupun langsung di-install di Desktop, Laptop, Tablet, dan Smartphone layaknya aplikasi ringan dengan data sinkron otomatis. Coba App Tour langsung tanpa daftar akun.'
+                : 'Access via browser or install directly on Desktop, Laptop, Tablet, and Smartphone as a lightweight app with automatic sync. Explore the App Tour right now with zero sign-up.'}
             </p>
           </div>
 

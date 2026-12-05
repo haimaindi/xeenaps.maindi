@@ -14,9 +14,9 @@ const MODULES: ModuleItem[] = [
     nameId: 'Smart Library (Lebih Pintar dari Zot*ro / Mend*ley)',
     nameEn: 'Smart Library (Smarter than Zot*ro / Mend*ley)',
     summaryId:
-      'Pengisian metadata otomatis (Autofill), pembelajaran aktif dengan berbagai mode Spaced Repetition, terintegrasi AI untuk membuat Peta Pikiran (MindMap), Visual, Audio & Video belajar, Penampil Dokumen Interaktif, Pembuatan Soal, Presentasi (PPT), Catatan, Konsultasi AI, dan Pencarian Metadata Pintar.',
+      'Mendukung hampir semua jenis file dan link referensi, lengkap dengan pengisian metadata otomatis (Autofill), pembelajaran aktif berbagai mode Spaced Repetition, terintegrasi AI untuk membuat MindMap, Visual, Audio & Video belajar, Penampil Dokumen Interaktif, Pembuatan Soal, Presentasi (PPT), Catatan, Konsultasi AI, dan Pencarian Metadata Pintar.',
     summaryEn:
-      'Automatic reference autofill, Active Learning with multiple Spaced Repetition modes, AI-generated MindMaps, Visuals, Audio & Video, Interactive Document Viewer, Question & PPT creation, Notes, AI Consultation, and Smart Search Metadata.',
+      'Supports almost any file format and reference link, complete with automatic metadata Autofill, Active Learning with multiple Spaced Repetition modes, AI-generated MindMaps, Visuals, Audio & Video, Interactive Document Viewer, Question & PPT creation, Notes, AI Consultation, and Smart Search Metadata.',
     highlightId: 'Tersedia di Basic, Plus & Pro',
     highlightEn: 'Included in Basic, Plus & Pro',
   },
@@ -143,138 +143,172 @@ const MODULES: ModuleItem[] = [
 ];
 
 export function ModulesSection({ lang, onOpenAppTour }: ModulesSectionProps) {
-  const [filter, setFilter] = useState<ModuleFilter>('all');
+  const [filter, setFilter] = useState<ModuleFilter>('basic');
 
   const filteredModules =
     filter === 'all' ? MODULES : MODULES.filter((item) => item.tier === filter);
 
   return (
-    <section id="modules" className="py-14 sm:py-20 bg-white border-b border-slate-200">
+    <section id="modules" className="py-14 sm:py-16 bg-white border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold text-sky-900">
-              {lang === 'id'
-                ? 'Alur Kerja Terhubung · Bukan Sekadar Fitur Terpisah'
-                : 'Connected Academic Pipeline · Far Beyond Isolated Tools'}
-            </p>
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900 text-balance">
-              {lang === 'id'
-                ? 'Semua yang Anda butuhkan untuk belajar, meneliti, mengajar, dan berkarya, saling tersambung otomatis.'
-                : 'Everything you need to study, research, teach, and build your academic career, automatically connected.'}
-            </h2>
-            <p className="text-sm text-slate-600">
-              {lang === 'id'
-                ? 'Cocok untuk mahasiswa, dosen, peneliti, dan pembelajar aktif yang ingin cara kerja lebih pintar tanpa mengulang input data di banyak aplikasi.'
-                : 'Built for students, lecturers, researchers, and active learners who want a smarter workflow without re-entering data across multiple apps.'}
-            </p>
-          </div>
-
-          <div
-            role="tablist"
-            aria-label={lang === 'id' ? 'Filter Paket Fitur' : 'Filter Feature Tier'}
-            className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200 self-start lg:self-auto"
-          >
-            <button
-              type="button"
-              onClick={() => setFilter('all')}
-              className={`min-h-11 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                filter === 'all'
-                  ? 'bg-white text-sky-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              {lang === 'id' ? 'Semua Fitur' : 'All Features'}
-            </button>
-            <button
-              type="button"
-              onClick={() => setFilter('basic')}
-              className={`min-h-11 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                filter === 'basic'
-                  ? 'bg-white text-sky-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Basic
-            </button>
-            <button
-              type="button"
-              onClick={() => setFilter('plus')}
-              className={`min-h-11 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                filter === 'plus'
-                  ? 'bg-white text-sky-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Plus
-            </button>
-            <button
-              type="button"
-              onClick={() => setFilter('pro')}
-              className={`min-h-11 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
-                filter === 'pro'
-                  ? 'bg-white text-sky-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Pro
-            </button>
-          </div>
+        {/* Clean Vertical Header */}
+        <div className="max-w-4xl space-y-2.5">
+          <p className="text-xs font-semibold text-sky-900">
+            {lang === 'id'
+              ? 'Kerja Sekali, Kepakai Berkali-Kali'
+              : 'Work Once, Reuse Everywhere'}
+          </p>
+          <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-slate-900 leading-snug text-balance">
+            {lang === 'id'
+              ? 'Tidak perlu lagi mengetik ulang data yang sama dari tahap belajar sampai bikin CV.'
+              : 'Stop re-entering the same academic data from early study to your final CV.'}
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
+            {lang === 'id'
+              ? 'Semua fitur dari aplikasi terpisah disatukan di sini secara simpel. Setiap referensi, catatan riset, hingga jadwal mengajar tersimpan rapi, mudah dicari lagi, dan siap dimanfaatkan ulang.'
+              : 'Tools usually split across apps come together cleanly here. Every reference, research note, and teaching log stays organized, searchable, and ready to reuse.'}
+          </p>
         </div>
 
-        {/* 3-Stage Value Pipeline Summary */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1">
-            <p className="text-xs font-mono font-semibold text-sky-900">
-              {lang === 'id' ? 'Tahap 01 · Basic, Plus & Pro' : 'Stage 01 · Basic, Plus & Pro'}
-            </p>
-            <h3 className="text-sm font-bold text-slate-900">
+        {/* 3 Interactive Stage Selector Cards (Full Picture Without Cognitive Overload) */}
+        <div
+          role="tablist"
+          aria-label={lang === 'id' ? 'Tahap Alur Kerja Xeenaps' : 'Xeenaps Workflow Stages'}
+          className="grid grid-cols-1 md:grid-cols-3 gap-4"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={filter === 'basic'}
+            onClick={() => setFilter('basic')}
+            className={`text-left rounded-2xl border p-5 space-y-2 transition-all cursor-pointer ${
+              filter === 'basic'
+                ? 'border-sky-900 bg-sky-50/70 ring-1 ring-sky-900 shadow-xs'
+                : 'border-slate-200 bg-slate-50/70 hover:border-slate-300 hover:bg-slate-50'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-mono font-bold text-sky-900">
+                {lang === 'id' ? 'Tahap 01 · Basic (3 Modul)' : 'Stage 01 · Basic (3 Modules)'}
+              </span>
+              <span className="text-xs font-semibold text-slate-500">
+                {filter === 'basic' ? (lang === 'id' ? 'Aktif' : 'Active') : '->'}
+              </span>
+            </div>
+            <h3 className="text-base font-bold text-slate-900">
               {lang === 'id' ? 'Temukan & Kuasai Materi' : 'Discover & Master Material'}
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
               {lang === 'id'
-                ? 'Cari jurnal PICO/PEO/SPIDER, simpan di Smart Library, lalu ubah menjadi MindMap, Audio/Video, PPT, Soal, dan Spaced Repetition.'
-                : 'Find papers via PICO/PEO/SPIDER, save to Smart Library, and turn them into MindMaps, Audio/Video, PPTs, Quizzes, and Spaced Repetition.'}
+                ? 'Smart Library (multi-file & link), Pencarian PICO/PEO/SPIDER, MindMap, Audio/Video, PPT, Soal & Spaced Repetition.'
+                : 'Smart Library (multi-file & links), PICO/PEO/SPIDER search, MindMaps, Audio/Video, PPTs, Quizzes & Spaced Repetition.'}
             </p>
-          </div>
+          </button>
 
-          <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1">
-            <p className="text-xs font-mono font-semibold text-sky-900">
-              {lang === 'id' ? 'Tahap 02 · Plus & Pro' : 'Stage 02 · Plus & Pro'}
-            </p>
-            <h3 className="text-sm font-bold text-slate-900">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={filter === 'plus'}
+            onClick={() => setFilter('plus')}
+            className={`text-left rounded-2xl border p-5 space-y-2 transition-all cursor-pointer ${
+              filter === 'plus'
+                ? 'border-sky-900 bg-sky-50/70 ring-1 ring-sky-900 shadow-xs'
+                : 'border-slate-200 bg-slate-50/70 hover:border-slate-300 hover:bg-slate-50'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-mono font-bold text-sky-900">
+                {lang === 'id' ? 'Tahap 02 · Plus (4 Modul)' : 'Stage 02 · Plus (4 Modules)'}
+              </span>
+              <span className="text-xs font-semibold text-slate-500">
+                {filter === 'plus' ? (lang === 'id' ? 'Aktif' : 'Active') : '->'}
+              </span>
+            </div>
+            <h3 className="text-base font-bold text-slate-900">
               {lang === 'id' ? 'Riset & Publikasi Sistematis' : 'Systematic Research & Publishing'}
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
               {lang === 'id'
-                ? 'Saring literatur ala Ray*an, temukan research gap lewat AI Brainstorming, kelola log riset, hingga arsip publikasi & LoA.'
-                : 'Screen papers Ray*an-style, uncover research gaps with AI Brainstorming, and track research logs alongside publication LoAs.'}
+                ? 'Tinjauan ala Ray*an, AI Brainstorming Ide Riset, Manajemen Data Riset & Arsip Publikasi.'
+                : 'Ray*an-style screening, AI Research Brainstorming, Research Data Logs & Publication Archives.'}
             </p>
-          </div>
+          </button>
 
-          <div className="rounded-xl border border-sky-200 bg-sky-50/50 p-4 space-y-1">
-            <p className="text-xs font-mono font-semibold text-sky-900">
-              {lang === 'id' ? 'Tahap 03 · Eksklusif Pro' : 'Stage 03 · Pro Exclusive'}
-            </p>
-            <h3 className="text-sm font-bold text-slate-900">
-              {lang === 'id'
-                ? 'Mengajar, Bank Soal & CV Otomatis'
-                : 'Teaching, Exam Bank & Auto-CV'}
+          <button
+            type="button"
+            role="tab"
+            aria-selected={filter === 'pro'}
+            onClick={() => setFilter('pro')}
+            className={`text-left rounded-2xl border p-5 space-y-2 transition-all cursor-pointer ${
+              filter === 'pro'
+                ? 'border-sky-900 bg-sky-50/70 ring-1 ring-sky-900 shadow-xs'
+                : 'border-slate-200 bg-sky-50/30 hover:border-sky-300 hover:bg-sky-50/50'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-mono font-bold text-sky-900">
+                {lang === 'id' ? 'Tahap 03 · Pro (4 Modul)' : 'Stage 03 · Pro (4 Modules)'}
+              </span>
+              <span className="text-xs font-semibold text-slate-500">
+                {filter === 'pro' ? (lang === 'id' ? 'Aktif' : 'Active') : '->'}
+              </span>
+            </div>
+            <h3 className="text-base font-bold text-slate-900">
+              {lang === 'id' ? 'Mengajar, Bank Soal & Auto-CV' : 'Teaching, Exam Bank & Auto-CV'}
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
               {lang === 'id'
-                ? 'Fitur karier akademik yang tidak ada di tools gratis: kalender & laporan mengajar, bank soal ujian, rekam aktivitas, dan CV siap cetak.'
-                : 'Career tools unavailable in free stacks: class calendars & workload reports, exam banks, activity records, and instant CVs.'}
+                ? 'Manajemen Mengajar Lengkap, Bank Soal & Latihan Ujian, Rekam Aktivitas & CV Otomatis.'
+                : 'Teaching Management, Question Bank & Exam Mode, Activities Record & Automated CV Generator.'}
             </p>
-          </div>
+          </button>
         </div>
 
-        {/* Clean Responsive Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        {/* Filter Bar + Show All Option */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="text-xs font-semibold text-slate-500">
+            {filter === 'all'
+              ? lang === 'id'
+                ? 'Menampilkan seluruh 11 modul Xeenaps:'
+                : 'Showing all 11 Xeenaps modules:'
+              : filter === 'basic'
+                ? lang === 'id'
+                  ? 'Detail Tahap 01 (Paket Basic, Plus & Pro):'
+                  : 'Stage 01 Details (Included in Basic, Plus & Pro):'
+                : filter === 'plus'
+                  ? lang === 'id'
+                    ? 'Detail Tahap 02 (Paket Plus & Pro):'
+                    : 'Stage 02 Details (Included in Plus & Pro):'
+                  : lang === 'id'
+                    ? 'Detail Tahap 03 (Eksklusif Paket Pro):'
+                    : 'Stage 03 Details (Pro Exclusive):'}
+          </p>
+
+          <button
+            type="button"
+            onClick={() => setFilter(filter === 'all' ? 'basic' : 'all')}
+            className="min-h-11 px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-sky-900 transition-colors cursor-pointer"
+          >
+            {filter === 'all'
+              ? lang === 'id'
+                ? 'Ringkas per Tahap'
+                : 'View by Stage'
+              : lang === 'id'
+                ? 'Lihat Semua 11 Modul Sekaligus'
+                : 'Show All 11 Modules'}
+          </button>
+        </div>
+
+        {/* Focused Module Grid */}
+        <div
+          className={`grid grid-cols-1 sm:grid-cols-2 ${
+            filteredModules.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'
+          } gap-4 sm:gap-5`}
+        >
           {filteredModules.map((mod) => (
             <article
               key={mod.id}
-              className="rounded-2xl border border-slate-200 bg-slate-50/50 p-5 flex flex-col justify-between gap-4 hover:border-slate-300 transition-colors"
+              className="rounded-2xl border border-slate-200 bg-slate-50/50 p-5 flex flex-col justify-between gap-3 hover:border-slate-300 transition-colors"
             >
               <div className="space-y-2">
                 <p className="text-xs font-semibold text-sky-900">
@@ -291,7 +325,7 @@ export function ModulesSection({ lang, onOpenAppTour }: ModulesSectionProps) {
           ))}
         </div>
 
-        {/* App Tour Callout */}
+        {/* App Tour Callout + Bridge to ROI */}
         <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1">
             <h3 className="text-base font-bold text-slate-900">
@@ -301,18 +335,26 @@ export function ModulesSection({ lang, onOpenAppTour }: ModulesSectionProps) {
             </h3>
             <p className="text-sm text-slate-600">
               {lang === 'id'
-                ? 'Coba App Tour interaktif secara langsung tanpa harus mendaftar akun.'
-                : 'Explore our interactive App Tour right away with zero registration.'}
+                ? 'Coba App Tour interaktif langsung tanpa daftar akun, atau cek berapa jam dan biaya yang Anda hemat di bawah.'
+                : 'Explore our interactive App Tour with zero registration, or calculate your time and cost savings below.'}
             </p>
           </div>
-          <button
-            type="button"
-            onClick={onOpenAppTour}
-            className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-xl bg-sky-900 hover:bg-sky-950 text-white text-sm font-bold whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <span>{lang === 'id' ? 'Buka App Tour' : 'Launch App Tour'}</span>
-            <ArrowUpRight className="w-4 h-4 shrink-0" />
-          </button>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <a
+              href="#roi-calculator"
+              className="inline-flex items-center justify-center min-h-11 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-sm font-semibold whitespace-nowrap transition-colors"
+            >
+              {lang === 'id' ? 'Hitung ROI Anda' : 'Calculate ROI'}
+            </a>
+            <button
+              type="button"
+              onClick={onOpenAppTour}
+              className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-xl bg-sky-900 hover:bg-sky-950 text-white text-sm font-bold whitespace-nowrap cursor-pointer transition-colors"
+            >
+              <span>{lang === 'id' ? 'Buka App Tour' : 'Launch App Tour'}</span>
+              <ArrowUpRight className="w-4 h-4 shrink-0" />
+            </button>
+          </div>
         </div>
       </div>
     </section>

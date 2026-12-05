@@ -18,12 +18,12 @@ export function HeroSection({
   return (
     <section
       id="top"
-      className="pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20 border-b border-slate-200 bg-white"
+      className="pt-6 pb-10 sm:pt-10 sm:pb-12 lg:pt-10 lg:pb-14 border-b border-slate-200 bg-white"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 lg:space-y-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* Left Column: UVP & Primary CTA */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* Left Column: Focused 5-Second Value Proposition & Primary CTA */}
+          <div className="lg:col-span-6 space-y-5">
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-600">
               <BrandLogoImage
                 src={xeenapsLogoUrl}
@@ -34,12 +34,11 @@ export function HeroSection({
               <span aria-hidden="true">·</span>
               <span>Smart Personal Learning Platform</span>
               <span aria-hidden="true">·</span>
-              <a
-                href="https://maindi.id"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sky-900 hover:underline rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-900"
-              >
+              <span className="font-mono font-bold text-sky-900">
+                {lang === 'id' ? 'Versi 2.0' : 'Version 2.0'}
+              </span>
+              <span aria-hidden="true">·</span>
+              <span className="inline-flex items-center gap-1.5 text-slate-700">
                 <BrandLogoImage
                   src={maindiLogoUrl}
                   alt="Maindi"
@@ -47,19 +46,19 @@ export function HeroSection({
                   sizeClassName="w-4 h-4"
                 />
                 <span>{lang === 'id' ? 'oleh Maindi' : 'by Maindi'}</span>
-              </a>
+              </span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight text-balance">
               {lang === 'id'
-                ? 'Stop Pindah-Pindah Aplikasi. Satu Ruang Kerja Pribadi untuk Belajar, Riset & Mengajar.'
-                : 'Stop Switching Between Apps. One Private Workspace for Learning, Research & Teaching.'}
+                ? 'Stop Kerepotan Pakai Banyak Aplikasi. Belajar, Riset & Mengajar Cukup di Satu Aplikasi.'
+                : 'Stop Juggling Multiple Apps. Study, Research & Teaching in One Private App.'}
             </h1>
 
-            <p className="text-base text-slate-600 leading-relaxed max-w-2xl">
+            <p className="text-base text-slate-600 leading-relaxed max-w-xl">
               {lang === 'id'
-                ? 'Satukan seluruh alur belajar, riset, mengajar, hingga karier akademik dalam satu aplikasi pribadi yang terhubung otomatis. Sekali bayar seumur hidup tanpa langganan bulanan, dilengkapi AI terintegrasi dan ruang simpan awal 2.250 MB milik Anda sendiri.'
-                : 'Unite your learning, research, teaching, and academic career in one automatically connected personal app. Pay once forever with zero monthly fees, built-in AI, and 2,250 MB of isolated private storage.'}
+                ? 'Semua fitur belajar, riset, jadwal mengajar, bank soal, sampai cetak CV otomatis kini tersimpan rapi di satu tempat yang mudah dicari dan siap dipakai ulang. Bayar sekali tanpa langganan bulanan, lengkap dengan AI terintegrasi dan kapasitas besar.'
+                : 'All your study, research, teaching, question banks, and automated CVs stay organized in one searchable, reusable private app. Pay once with zero monthly subscriptions, built-in AI, and generous storage.'}
             </p>
 
             {/* Primary & Secondary Actions */}
@@ -81,19 +80,19 @@ export function HeroSection({
               </a>
             </div>
 
-            {/* Flexible Cross-Device & App Tour Note */}
-            <div className="pt-2 flex items-start gap-2.5 text-xs text-slate-500 leading-relaxed">
+            {/* Risk-Reversal & Installable Cross-Device Micro-Copy */}
+            <div className="flex items-start gap-2.5 text-xs text-slate-500 leading-relaxed">
               <Monitor className="w-4 h-4 text-sky-900 shrink-0 mt-0.5" />
               <p>
                 {lang === 'id'
-                  ? 'Akses fleksibel kapan pun & di mana pun lewat Desktop, Laptop, Tablet, maupun Smartphone dengan data tersinkronisasi otomatis. Coba App Tour langsung tanpa daftar akun (layar Desktop paling optimal untuk kerja mendalam).'
-                  : 'Flexible anytime, anywhere access across Desktop, Laptop, Tablet, and Smartphone with automatic sync. Try the App Tour sign-up free (Desktop offers the best widescreen deep-work experience).'}
+                  ? 'Bisa diakses dan di-install di Desktop, Laptop, Tablet, dan Smartphone layaknya aplikasi ringan dengan data sinkron otomatis. Coba App Tour sekarang tanpa daftar akun.'
+                  : 'Access via browser or install directly on Desktop, Laptop, Tablet, and Smartphone as a lightweight app with automatic sync. Try the App Tour now with zero sign-up.'}
               </p>
             </div>
           </div>
 
           {/* Right Column: Desktop Monitor Mockup + Overlaid iPhone Mockup */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-6">
             <div className="relative pb-6 sm:pb-8 pr-3 sm:pr-8">
               {/* Desktop Monitor Frame */}
               <div className="w-full">
@@ -106,6 +105,7 @@ export function HeroSection({
                           ? 'Tampilan Desktop Aplikasi Xeenaps'
                           : 'Xeenaps Desktop Application View'
                       }
+                      fetchPriority="high"
                       referrerPolicy="no-referrer"
                       className="w-full h-auto block"
                     />
@@ -117,7 +117,7 @@ export function HeroSection({
               </div>
 
               {/* Overlaid iPhone Frame */}
-              <div className="absolute right-0 bottom-0 w-28 sm:w-40 md:w-44 lg:w-40 xl:w-48 z-10">
+              <div className="absolute right-0 bottom-0 w-24 sm:w-36 md:w-40 lg:w-36 xl:w-44 z-10">
                 <div className="rounded-3xl bg-slate-900 p-1.5 sm:p-2 shadow-2xl border border-slate-700">
                   <div className="relative rounded-2xl overflow-hidden bg-sky-950">
                     <div
@@ -131,6 +131,7 @@ export function HeroSection({
                           ? 'Tampilan Mobile iPhone Aplikasi Xeenaps'
                           : 'Xeenaps iPhone Mobile Application View'
                       }
+                      fetchPriority="high"
                       referrerPolicy="no-referrer"
                       className="w-full h-auto block"
                     />
@@ -142,6 +143,53 @@ export function HeroSection({
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Quick Proof & Audience Strip (Peeking Anchor into Value Sections) */}
+        <div className="pt-6 border-t border-slate-200 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div className="space-y-0.5">
+            <p className="text-sm sm:text-base font-extrabold text-sky-900 font-mono tabular-nums">
+              {lang === 'id' ? '11 Modul Terhubung' : '11 Connected Modules'}
+            </p>
+            <p className="text-xs text-slate-600">
+              {lang === 'id'
+                ? 'Belajar, Riset, Mengajar & Auto-CV'
+                : 'Study, Research, Teaching & Auto-CV'}
+            </p>
+          </div>
+
+          <div className="space-y-0.5">
+            <p className="text-sm sm:text-base font-extrabold text-sky-900 font-mono tabular-nums">
+              {lang === 'id' ? '1 Orang · 1 Aplikasi' : '1 User · 1 Private App'}
+            </p>
+            <p className="text-xs text-slate-600">
+              {lang === 'id'
+                ? 'Database & penyimpanan pribadi terpisah'
+                : 'Isolated personal database & storage'}
+            </p>
+          </div>
+
+          <div className="space-y-0.5">
+            <p className="text-sm sm:text-base font-extrabold text-sky-900 font-mono tabular-nums">
+              {lang === 'id' ? 'Sekali Bayar · Versi 2.0' : 'One-Time Pay · Version 2.0'}
+            </p>
+            <p className="text-xs text-slate-600">
+              {lang === 'id'
+                ? 'Bebas biaya sewa aplikasi bulanan'
+                : 'Zero monthly app subscription fees'}
+            </p>
+          </div>
+
+          <div className="space-y-0.5">
+            <p className="text-sm sm:text-base font-extrabold text-sky-900">
+              {lang === 'id' ? 'Dosen, Dokter & Mahasiswa' : 'Lecturers, Doctors & Scholars'}
+            </p>
+            <p className="text-xs text-slate-600">
+              {lang === 'id'
+                ? 'Dirancang untuk alur kerja S1-S3 & PPDS'
+                : 'Built for undergrad, PhD & medical workflows'}
+            </p>
           </div>
         </div>
       </div>

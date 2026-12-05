@@ -1,15 +1,15 @@
 # Xeenaps by Maindi
 
-> Smart Personal Learning Platform — Satu ruang kerja pribadi terhubung untuk belajar, riset, mengajar, dan karier akademik dengan sistem sekali bayar seumur hidup.
+> Smart Personal Learning Platform (Versi 2.0) - Satu aplikasi pribadi untuk belajar, riset, mengajar, dan karier akademik dengan sistem sekali bayar tanpa langganan bulanan.
 
 - URL Resmi Xeenaps: https://xeenaps.maindi.id/
 - Live App Tour (Tanpa Daftar Akun): https://demo-xeenaps.maindi.id/app-tour
 - Website Induk (Maindi): https://maindi.id/
 - WhatsApp CS Resmi: +62 857-4314-7338 (https://wa.me/6285743147338)
 
-## Ringkasan Produk (Xeenaps)
+## Ringkasan Produk (Xeenaps Versi 2.0)
 
-Xeenaps adalah aplikasi pribadi (one-user, one-isolated-app) yang menyatukan seluruh alur kerja akademik dan pembelajaran dari hulu ke hilir tanpa biaya langganan bulanan wajib. Setiap pengguna mendapatkan instansi aplikasi terpisah dengan database privat, penyimpanan awal 2.250 MB (±1.100–1.500+ PDF jurnal, 7,5x lebih besar dari kuota gratis Zotero 300 MB), serta AI terintegrasi di dalam ruang kerja. Dapat diakses fleksibel melalui browser di Desktop, Laptop, Tablet, dan Smartphone dengan sinkronisasi otomatis.
+Xeenaps adalah aplikasi pribadi (one-user, one-isolated-app) yang menyatukan seluruh fitur belajar, riset, mengajar, dan penyusunan CV dalam satu tempat yang simpel, tertata rapi, mudah dicari ulang, dan siap dimanfaatkan kembali tanpa biaya langganan bulanan. Setiap pengguna menerima versi rilis terkini saat pembelian (saat ini Versi 2.0) lengkap dengan database privat, ruang simpan awal 2.250 MB (±1.100-1.500+ PDF jurnal, 7,5x lebih besar dari kuota gratis Zotero 300 MB), kemampuan membaca referensi langsung lewat tautan drive cloud tanpa memakan kuota upload, serta AI terintegrasi. Dapat diakses melalui browser maupun di-install langsung di Desktop, Laptop, Tablet, dan Smartphone layaknya aplikasi ringan dengan sinkronisasi otomatis.
 
 ## Target Pengguna Utama
 
@@ -20,30 +20,31 @@ Xeenaps adalah aplikasi pribadi (one-user, one-isolated-app) yang menyatukan sel
 
 ## 11 Modul Terhubung & Paket Sekali Bayar (Batch 1)
 
-### 1. Paket BASIC — Rp 399.000 / $49 (Harga Normal Rp 499.000 / $59)
+### 1. Paket BASIC - Rp 399.000 / $49 (Harga Normal Rp 499.000 / $59)
 - **Smart Library**: Autofill metadata referensi otomatis, Active Learning dengan berbagai mode Spaced Repetition, AI MindMap, Visual, Audio & Video belajar, Interactive Document Viewer, pembuat Soal & PPT, Catatan, Konsultasi AI, dan Smart Search Metadata.
 - **Find Literature**: Pencarian literatur kredibel open-access dalam mode Umum, PICO, PEO, dan SPIDER.
 - **Dashboard, Folders & Notebook**: Ringkasan progres belajar harian, penataan folder rapi, dan buku catatan digital yang terhubung ke referensi.
-- **Kapasitas & Akses**: Storage awal 2.250 MB + database terpisah + akses lintas perangkat.
+- **Kapasitas & Akses**: Storage awal 2.250 MB + baca tautan drive cloud + database terpisah + akses dan install lintas perangkat.
 
-### 2. Paket PLUS — Rp 849.000 / $109 (Harga Normal Rp 1.099.000 / $129)
+### 2. Paket PLUS - Rp 849.000 / $109 (Harga Normal Rp 1.099.000 / $129)
 - Seluruh fitur paket Basic.
 - **Rayyan-Style Literature Review**: Penyaringan dan tinjauan literatur sistematis cepat dan terstruktur.
 - **AI-Assisted Brainstorming for Research Idea**: Eksplorasi dan validasi ide penelitian sebelum menyusun proposal atau naskah.
 - **Research Data Management & Publication Data**: Pengelolaan log riset, jadwal eksperimen, riwayat naskah ilmiah, sitasi, dan arsip LoA publikasi.
 
-### 3. Paket PRO (Nilai Terbaik) — Rp 999.000 / $129 (Harga Normal Rp 1.490.000 / $199)
+### 3. Paket PRO (Nilai Terbaik) - Rp 999.000 / $129 (Harga Normal Rp 1.490.000 / $199)
 - Seluruh fitur paket Basic & Plus.
 - **Comprehensive Teaching Management**: Kalender kelas, materi pertemuan, log perkuliahan, dan rekap laporan mengajar.
 - **Question Bank & Focused Exam Mode**: Pembuatan bank soal dari materi referensi lengkap dengan mode latihan ujian terfokus.
 - **Activities Record**: Arsip portofolio akademik lengkap (publikasi, hibah, seminar, penghargaan, sertifikat).
 - **Automated CV Generator**: Pembuatan CV akademik dan profesional siap cetak yang tersinkronisasi otomatis dengan profil dan rekam aktivitas.
 
-### Add-On Sekali Bayar & Layanan Opsional
-- **Add-On Extra Storage**: Rp 150.000 / $15 sekali bayar per upgrade saat ruang simpan 2.250 MB penuh.
-- **Add-On Extra AI Key for Longer Limit**: Rp 150.000 / $15 sekali bayar per upgrade saat kuota AI habis.
-- **Upgrade Tier** (Basic → Plus, Plus → Pro, Basic → Pro): Selisih harga paket + Rp 150.000 / $15.
-- **Xeenaps Priority (Opsional)**: Rp 25.000/bulan ($3/bln) untuk prioritas maintenance, free konsultasi, dan diskon 10% semua Add-On. Tanpa berlangganan Priority pun aplikasi tetap dapat digunakan selamanya.
+### Add-On Sekali Bayar, Pembaruan Versi & Layanan Opsional
+- **Add-On Extra Storage**: Rp 150.000 / $15 biaya konfigurasi sekali bayar untuk menambah kapasitas penyimpanan baru saat ruang simpan 2.250 MB penuh.
+- **Add-On Extra AI Usage**: Rp 150.000 / $15 biaya konfigurasi sekali bayar untuk menaikkan batas penggunaan AI saat kuota harian/bulanan terasa kurang memenuhi kebutuhan.
+- **Upgrade Tier** (Basic -> Plus, Plus -> Pro, Basic -> Pro): Selisih harga paket + Rp 150.000 / $15.
+- **Xeenaps Priority (Opsional)**: Rp 25.000/bulan ($3/bln) untuk prioritas maintenance, free konsultasi, dan diskon 10% semua Add-On. Tanpa berlangganan Priority pun aplikasi versi Anda tetap dapat digunakan jangka panjang. Perbaikan gratis 100% berlaku khusus untuk error murni dari sisi developer.
+- **Pembaruan Versi & Infrastruktur**: Pembaruan fitur versi berikutnya tidak masuk otomatis (tersedia melalui order upgrade request). Infrastruktur berjalan di atas service provider besar yang mapan dan dioptimasi untuk jangka panjang, dengan risiko perubahan kebijakan pihak ketiga di luar kendali dan tanggung jawab pengembang.
 
 ## Tentang Maindi (Pengembang & Ekosistem)
 
@@ -53,9 +54,9 @@ Xeenaps dikembangkan dan dikelola oleh **Maindi** (https://maindi.id), mitra tek
   1. Pengembangan Software & IoT (aplikasi web/mobile custom, sistem klinik/riset, integrasi perangkat IoT).
   2. Pengelolaan Menyeluruh (deployment, maintenance, pemeliharaan infrastruktur, keamanan data, dan pendampingan teknis jangka panjang).
 - **Portofolio Nyata Maindi**:
-  - **Xeenaps** (https://xeenaps.maindi.id) — Smart Personal Learning, Research & Teaching Platform.
-  - **KoncoKemo** — Aplikasi pendampingan pasien kemoterapi & layanan kesehatan.
-  - **siFeli** — Sistem informasi dan solusi digital terintegrasi.
+  - **Xeenaps** (https://xeenaps.maindi.id) - Smart Personal Learning, Research & Teaching Platform.
+  - **KoncoKemo** - Aplikasi pendampingan pasien kemoterapi & layanan kesehatan.
+  - **siFeli** - Sistem informasi dan solusi digital terintegrasi.
 - **Jaminan Kerahasiaan (NDA)**: Untuk pengembangan khusus dan proyek institusional/riset, Maindi menyediakan jaminan kerahasiaan data dan perlindungan hak kekayaan intelektual melalui Non-Disclosure Agreement (NDA).
 
 ## Kontak Resmi

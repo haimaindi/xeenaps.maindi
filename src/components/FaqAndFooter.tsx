@@ -22,32 +22,32 @@ const FAQS: FaqEntry[] = [
   {
     qId: 'Bukankah fitur-fitur ini bisa didapat gratis dengan menggabungkan GDr*ve, Zot*ro/Mend*ley, Notebo*kLM, Cha*GPT, Gem*ni, Cla*de, dan Not*on?',
     qEn: 'Can I not get similar features for free by combining GDr*ve, Zot*ro/Mend*ley, Notebo*kLM, Cha*GPT, Gem*ni, Cla*de, and Not*on?',
-    aId: 'Masing-masing alat gratis tersebut memang bagus di fungsinya sendiri, tetapi terpisah-pisah. Anda harus download dan upload ulang PDF berkali-kali, menghadapi batas 300 MB di Zot*ro gratis, limit pesan dan upload harian AI saat deadline, serta tidak memiliki fitur akademik terhubung seperti pencarian PICO/PEO/SPIDER, Spaced Repetition, Bank Soal, Manajemen Pengajaran, Rekam Aktivitas, dan Auto-CV yang tersinkronisasi dari database yang sama. Xeenaps menyatukan semuanya dalam satu aplikasi pribadi sekali bayar.',
-    aEn: 'Each free tool works well in isolation, but they do not connect. You end up re-uploading PDFs repeatedly, hitting the 300 MB free Zot*ro limit, running into daily free AI message and upload caps during deadlines, and still lacking connected PICO/PEO/SPIDER search, Spaced Repetition, Question Banks, Teaching Management, Activity Records, and Auto-CV. Xeenaps unites the entire pipeline in one private one-time-payment app.',
+    aId: 'Masing-masing alat gratis tersebut memang bagus di fungsinya sendiri, tetapi terpisah-pisah. Anda harus download dan upload ulang PDF berkali-kali, menghadapi batas 300 MB di Zot*ro gratis, limit pesan dan upload harian AI saat deadline, serta tidak memiliki fitur akademik terhubung seperti pencarian PICO/PEO/SPIDER, Spaced Repetition, Bank Soal, Manajemen Pengajaran, Rekam Aktivitas, dan Auto-CV yang tersinkronisasi dari tempat yang sama. Xeenaps menyatukan semuanya dalam satu aplikasi pribadi sekali bayar yang tertata rapi dan mudah dicari ulang.',
+    aEn: 'Each free tool works well in isolation, but they do not connect. You end up re-uploading PDFs repeatedly, hitting the 300 MB free Zot*ro limit, running into daily free AI message and upload caps during deadlines, and still lacking connected PICO/PEO/SPIDER search, Spaced Repetition, Question Banks, Teaching Management, Activity Records, and Auto-CV. Xeenaps unites everything in one well-organized, searchable private app with a one-time payment.',
   },
   {
     qId: 'Apa yang saya terima saat membeli Xeenaps dan perangkat apa saja yang didukung?',
     qEn: 'What do I receive when purchasing Xeenaps and which devices are supported?',
-    aId: 'Anda menerima satu aplikasi pribadi yang sudah jadi dan siap langsung digunakan. Semua disiapkan tim kami hingga Anda tinggal login lewat browser. Xeenaps dapat diakses fleksibel kapan pun dan di mana pun melalui Desktop, Laptop, Tablet, maupun Smartphone dengan data tersinkronisasi otomatis.',
-    aEn: 'You receive a complete, ready-to-use personal application prepared by our team so you can sign in right away. Xeenaps works flexibly anytime and anywhere via browser on Desktop, Laptop, Tablet, and Smartphone with automatic sync.',
+    aId: 'Anda menerima satu aplikasi pribadi Versi 2.0 yang sudah jadi dan siap langsung digunakan. Semua disiapkan tim kami hingga Anda tinggal login lewat browser maupun langsung meng-install-nya di Desktop, Laptop, Tablet, dan Smartphone layaknya aplikasi ringan dengan data sinkron otomatis.',
+    aEn: 'You receive a complete, ready-to-use Version 2.0 personal application prepared by our team so you can sign in right away. Xeenaps works via browser and can also be installed directly on Desktop, Laptop, Tablet, and Smartphone as a lightweight app with automatic sync.',
   },
   {
     qId: 'Mengapa saya akan dibuatkan akun email baru khusus untuk aplikasi ini?',
     qEn: 'Why will a dedicated new email account be created for this app?',
-    aId: 'Email pribadi sering bercampur dengan foto dan dokumen non-kerja, sedangkan email kampus berisiko dinonaktifkan setelah Anda lulus atau pindah instansi. Dengan dibuatkan akun email khusus aplikasi oleh tim kami, aplikasi pribadi Anda memiliki database dan penyimpanan terisolasi yang steril, aman lintas institusi seumur hidup, serta mudah dirawat bila dibutuhkan.',
-    aEn: 'Personal emails mix academic work with private files, while university emails risk deactivation after graduation or job changes. By having our team create a dedicated app email for you, your isolated database and storage stay clean, institution-independent for life, and straightforward to maintain.',
+    aId: 'Email pribadi sering bercampur dengan foto dan dokumen non-kerja, sedangkan email kampus berisiko dinonaktifkan setelah Anda lulus atau pindah instansi. Dengan dibuatkan akun email khusus aplikasi oleh tim kami, aplikasi pribadi Anda memiliki database dan penyimpanan terpisah yang rapi, aman lintas institusi, serta mudah dirawat bila dibutuhkan.',
+    aEn: 'Personal emails mix academic work with private files, while university emails risk deactivation after graduation or job changes. By having our team create a dedicated app email for you, your isolated database and storage stay clean, institution-independent, and straightforward to maintain.',
   },
   {
-    qId: 'Berapa kapasitas penyimpanan awal dan bagaimana jika penyimpanan atau batas AI habis?',
-    qEn: 'How much initial storage is included and what happens if storage or AI limits run out?',
-    aId: 'Setiap paket sudah termasuk ruang simpan awal 2.250 MB (setara 2,25 GB) yang mampu menampung sekitar ±1.100–1.500+ artikel PDF jurnal, lebih dari 7,5x lebih lega dari kuota gratis Zot*ro (300 MB). Data teks catatan, soal, dan CV hampir tidak memakan kuota. Jika suatu saat penuh atau limit AI habis, Anda tetap bebas dari biaya bulanan: cukup beli Add-On Extra Storage atau Extra AI Key Rp 150.000 ($15) sekali bayar per upgrade.',
-    aEn: 'Every plan includes 2,250 MB (2.25 GB) of initial storage, holding roughly 1,100–1,500+ journal PDFs, over 7.5x larger than free 300 MB Zot*ro storage. Text notes, quizzes, and CVs barely consume space. If space fills up or AI limits run low, you never pay monthly rent: simply add a one-time Rp 150,000 ($15) Extra Storage or Extra AI Key upgrade.',
+    qId: 'Berapa kapasitas penyimpanan awal dan bagaimana jika penyimpanan atau batas AI terasa kurang?',
+    qEn: 'How much initial storage is included and what if storage or AI limits feel insufficient?',
+    aId: 'Setiap paket sudah termasuk ruang simpan awal 2.250 MB (±1.100-1.500+ PDF jurnal, 7,5x lebih lega dari kuota gratis Zot*ro 300 MB), ditambah kemampuan membaca referensi langsung lewat tautan GDr*ve mana pun tanpa memakan kuota upload. Data teks catatan, soal, dan CV juga hampir tidak memakan ruang. Jika suatu saat tetap butuh kapasitas lebih besar atau kuota AI harian/bulanan terasa kurang, cukup order Add-On Extra Storage atau Extra AI Usage Rp 150.000 ($15) biaya konfigurasi sekali bayar tanpa sewa bulanan.',
+    aEn: 'Every plan includes 2,250 MB initial storage (~1,100-1,500+ journal PDFs, 7.5x larger than free 300 MB Zot*ro), plus direct reference reading from any GDr*ve link without consuming upload quota. Text notes, quizzes, and CVs barely use space. Whenever you need extra capacity or higher daily/monthly AI limits, simply order a one-time Rp 150,000 ($15) Extra Storage or Extra AI Usage configuration Add-On with zero monthly fees.',
   },
   {
     qId: 'Apa keuntungan Xeenaps Priority dan bagaimana ketentuan maintenance-nya?',
     qEn: 'What are the benefits of Xeenaps Priority and how does maintenance work?',
-    aId: 'Dengan berlangganan opsional Xeenaps Priority Rp 25.000/bulan ($3/bln), Anda mendapat Prioritas Maintenance, Free Konsultasi, dan Diskon 10% untuk semua Add-On. Tanpa berlangganan pun aplikasi tetap bisa dipakai selamanya. Biaya maintenance di luar Priority hanya berlaku bila Anda meminta penyesuaian khusus; jika terjadi error sistem dari sisi developer, perbaikannya 100% gratis.',
-    aEn: 'With optional Xeenaps Priority at Rp 25,000/mo ($3/mo), you receive Priority Maintenance, Free Consultation, and 10% off all Add-Ons. Even without subscribing, your app keeps working forever. Standard maintenance fees apply only to custom requests or user-side issues; developer-side bugs are fixed 100% free.',
+    aId: 'Dengan berlangganan opsional Xeenaps Priority Rp 25.000/bulan ($3/bln), Anda mendapat Prioritas Maintenance, Free Konsultasi, dan Diskon 10% untuk semua Add-On. Tanpa berlangganan pun aplikasi versi Anda tetap bisa digunakan untuk jangka panjang. Perbaikan gratis 100% berlaku khusus apabila murni terjadi bug atau kesalahan sistem dari sisi developer; kendala akibat kesalahan atau perubahan dari sisi pengguna maupun permintaan penyesuaian khusus dikenakan biaya layanan.',
+    aEn: 'With optional Xeenaps Priority at Rp 25,000/mo ($3/mo), you receive Priority Maintenance, Free Consultation, and 10% off all Add-Ons. Even without subscribing, your purchased app version continues working long-term. 100% free fixes apply strictly to purely developer-side bugs; user-caused issues, user changes, or custom requests carry a service fee.',
   },
   {
     qId: 'Apakah bisa naik paket dari Basic ke Plus atau Pro di kemudian hari?',
@@ -119,8 +119,61 @@ export function FaqAndFooter({
         </div>
       </section>
 
+      {/* Closing CTA Banner */}
+      <section className="py-12 sm:py-16 bg-slate-900 text-white border-b border-slate-800">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+          <div className="space-y-3 max-w-2xl mx-auto">
+            <p className="text-xs font-mono font-semibold text-amber-400">
+              {lang === 'id'
+                ? 'Xeenaps Versi 2.0 · Sisa 7 dari 15 Slot Diskon Batch 1'
+                : 'Xeenaps Version 2.0 · 7 of 15 Batch 1 Discount Spots Left'}
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white text-balance">
+              {lang === 'id'
+                ? 'Stop Kerepotan Pakai Banyak Aplikasi. Mulai Pakai Aplikasi Pribadi Anda Hari Ini.'
+                : 'Stop Juggling Multiple Apps. Start Using Your Private Workspace Today.'}
+            </h2>
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+              {lang === 'id'
+                ? 'Tim kami bantu siapkan dari awal hingga Anda tinggal login dan langsung install di perangkat Anda. Tanya dulu atau amankan slot sekarang lewat WhatsApp CS.'
+                : 'Our team handles the full setup until you sign in and install across your devices. Ask questions or claim your spot now via WhatsApp CS.'}
+            </p>
+          </div>
+
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+            <a
+              href={footerWaHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2.5 min-h-12 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition-colors whitespace-nowrap"
+            >
+              <WhatsAppIcon className="w-5 h-5" />
+              <span>
+                {lang === 'id'
+                  ? 'Amankan Slot via WhatsApp CS'
+                  : 'Claim Spot via WhatsApp CS'}
+              </span>
+            </a>
+
+            <button
+              type="button"
+              onClick={onOpenAppTour}
+              className="inline-flex items-center justify-center min-h-12 px-6 py-3 rounded-xl border border-slate-700 bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer"
+            >
+              {lang === 'id' ? 'Coba Live App Tour Dulu' : 'Try Live App Tour First'}
+            </button>
+          </div>
+
+          <p className="text-xs text-slate-400">
+            {lang === 'id'
+              ? 'CS WhatsApp Resmi: +62 857-4314-7338 · Konsultasi gratis sebelum order'
+              : 'Official WhatsApp CS: +62 857-4314-7338 · Free pre-order consultation'}
+          </p>
+        </div>
+      </section>
+
       {/* Quiet Footer with Dynamic Maindi & Xeenaps Logos */}
-      <footer className="bg-white py-10 sm:py-12">
+      <footer className="bg-white pt-10 pb-24 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-slate-200">
             <div className="flex flex-wrap items-center gap-4">

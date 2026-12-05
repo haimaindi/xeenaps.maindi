@@ -90,7 +90,7 @@ export function OrderRequestModal({
 
     if (lang === 'id') {
       return [
-        `Halo CS Xeenaps by Maindi, saya ingin mengamankan slot harga diskon Batch 1 (update per ${formattedUpdateDate}) untuk aplikasi Xeenaps pribadi:`,
+        `Halo CS Xeenaps by Maindi, saya ingin mengamankan slot harga diskon Batch 1 (Versi 2.0 · update per ${formattedUpdateDate}) untuk aplikasi Xeenaps pribadi:`,
         `- Nama: ${fullName.trim()}`,
         `- Profesi/Peran: ${roleTextId}`,
         `- Paket Dipilih: ${getTierDisplay(selectedTier)}`,
@@ -104,7 +104,7 @@ export function OrderRequestModal({
     }
 
     return [
-      `Hello Xeenaps by Maindi CS Team, I would like to claim a Batch 1 discount spot (updated ${formattedUpdateDate}) for my private Xeenaps app:`,
+      `Hello Xeenaps by Maindi CS Team, I would like to claim a Batch 1 discount spot (Version 2.0 · updated ${formattedUpdateDate}) for my private Xeenaps app:`,
       `- Name: ${fullName.trim()}`,
       `- Role: ${roleTextEn}`,
       `- Selected Tier: ${getTierDisplay(selectedTier)}`,
@@ -166,8 +166,8 @@ export function OrderRequestModal({
             </h2>
             <p className="text-xs text-slate-500">
               {lang === 'id'
-                ? `Harga diskon per ${formattedUpdateDate} · 8/15 slot terisi (sisa 7 slot)`
-                : `Discount pricing as of ${formattedUpdateDate} · 8/15 claimed (7 spots left)`}
+                ? `Versi 2.0 · Harga diskon per ${formattedUpdateDate} · 8/15 slot terisi (sisa 7 slot)`
+                : `Version 2.0 · Discount pricing as of ${formattedUpdateDate} · 8/15 claimed (7 spots left)`}
             </p>
           </div>
 

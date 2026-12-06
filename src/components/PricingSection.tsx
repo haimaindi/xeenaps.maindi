@@ -454,9 +454,7 @@ export function PricingSection({
               : 'Supported Payment Methods (Confirmed via WhatsApp CS):'}
           </p>
           <p className="font-mono text-slate-700">
-            {lang === 'id'
-              ? 'QRIS · Transfer Bank / Virtual Account · E-Wallet · Global Payment'
-              : 'QRIS · Bank Transfer / Virtual Account · E-Wallet · Global Payment'}
+            Bank Transfer / PayPal for Global Payment
           </p>
         </div>
 
